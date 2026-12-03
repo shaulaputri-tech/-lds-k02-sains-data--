@@ -1,0 +1,316 @@
+komoditas,horizon_minggu,model,mae,rmse,mape_persen,jumlah_uji,dipakai
+Bawang Merah Ukuran Sedang,4,naif,2888,4156,7.53,104,True
+Bawang Merah Ukuran Sedang,4,rata4,4471,5905,11.43,104,False
+Bawang Merah Ukuran Sedang,4,drift12,3855,5294,11.58,104,False
+Bawang Merah Ukuran Sedang,4,musiman52,4806,7186,11.84,104,False
+Bawang Merah Ukuran Sedang,4,ses,3005,4281,7.82,104,False
+Bawang Merah Ukuran Sedang,8,naif,5110,7006,12.76,208,True
+Bawang Merah Ukuran Sedang,8,rata4,6291,8110,15.57,208,False
+Bawang Merah Ukuran Sedang,8,drift12,7281,9444,24.15,208,False
+Bawang Merah Ukuran Sedang,8,musiman52,8330,11601,21.37,208,False
+Bawang Merah Ukuran Sedang,8,ses,5200,7082,12.98,208,False
+Bawang Merah Ukuran Sedang,12,naif,6463,8692,15.63,312,True
+Bawang Merah Ukuran Sedang,12,rata4,7267,9364,17.38,312,False
+Bawang Merah Ukuran Sedang,12,drift12,9396,12323,37.26,312,False
+Bawang Merah Ukuran Sedang,12,musiman52,10377,13893,26.64,312,False
+Bawang Merah Ukuran Sedang,12,ses,6521,8737,15.76,312,False
+Bawang Putih Ukuran Sedang,4,naif,924,1895,2.7,104,True
+Bawang Putih Ukuran Sedang,4,rata4,1328,2280,3.87,104,False
+Bawang Putih Ukuran Sedang,4,drift12,1316,2238,3.75,104,False
+Bawang Putih Ukuran Sedang,4,musiman52,1433,2425,4.26,104,False
+Bawang Putih Ukuran Sedang,4,ses,950,1912,2.78,104,False
+Bawang Putih Ukuran Sedang,8,naif,1532,2575,4.54,208,True
+Bawang Putih Ukuran Sedang,8,rata4,1866,2744,5.49,208,False
+Bawang Putih Ukuran Sedang,8,drift12,2389,3349,6.83,208,False
+Bawang Putih Ukuran Sedang,8,musiman52,2441,3816,7.79,208,False
+Bawang Putih Ukuran Sedang,8,ses,1552,2579,4.59,208,False
+Bawang Putih Ukuran Sedang,12,naif,2015,2866,5.95,312,True
+Bawang Putih Ukuran Sedang,12,rata4,2194,2885,6.45,312,False
+Bawang Putih Ukuran Sedang,12,drift12,3260,4088,9.26,312,False
+Bawang Putih Ukuran Sedang,12,musiman52,3345,4932,11.18,312,False
+Bawang Putih Ukuran Sedang,12,ses,2015,2858,5.95,312,False
+Beras Kualitas Bawah I,4,naif,56,108,0.35,104,True
+Beras Kualitas Bawah I,4,rata4,91,146,0.57,104,False
+Beras Kualitas Bawah I,4,drift12,88,110,0.54,104,False
+Beras Kualitas Bawah I,4,musiman52,59,115,0.36,104,False
+Beras Kualitas Bawah I,4,ses,59,110,0.37,104,False
+Beras Kualitas Bawah I,8,naif,109,175,0.68,208,False
+Beras Kualitas Bawah I,8,rata4,152,208,0.95,208,False
+Beras Kualitas Bawah I,8,drift12,122,166,0.75,208,False
+Beras Kualitas Bawah I,8,musiman52,78,121,0.48,208,True
+Beras Kualitas Bawah I,8,ses,112,177,0.7,208,False
+Beras Kualitas Bawah I,12,naif,174,233,1.09,312,False
+Beras Kualitas Bawah I,12,rata4,205,259,1.29,312,False
+Beras Kualitas Bawah I,12,drift12,132,181,0.82,312,False
+Beras Kualitas Bawah I,12,musiman52,107,141,0.66,312,True
+Beras Kualitas Bawah I,12,ses,176,235,1.1,312,False
+Beras Kualitas Bawah II,4,naif,76,159,0.5,104,False
+Beras Kualitas Bawah II,4,rata4,128,220,0.84,104,False
+Beras Kualitas Bawah II,4,drift12,116,171,0.75,104,False
+Beras Kualitas Bawah II,4,musiman52,56,118,0.37,104,True
+Beras Kualitas Bawah II,4,ses,80,163,0.52,104,False
+Beras Kualitas Bawah II,8,naif,151,259,1.0,208,False
+Beras Kualitas Bawah II,8,rata4,197,303,1.3,208,False
+Beras Kualitas Bawah II,8,drift12,191,285,1.25,208,False
+Beras Kualitas Bawah II,8,musiman52,80,128,0.52,208,True
+Beras Kualitas Bawah II,8,ses,155,262,1.02,208,False
+Beras Kualitas Bawah II,12,naif,215,332,1.42,312,False
+Beras Kualitas Bawah II,12,rata4,243,364,1.61,312,False
+Beras Kualitas Bawah II,12,drift12,215,341,1.42,312,False
+Beras Kualitas Bawah II,12,musiman52,94,134,0.61,312,True
+Beras Kualitas Bawah II,12,ses,217,335,1.44,312,False
+Beras Kualitas Medium I,4,naif,84,167,0.51,104,False
+Beras Kualitas Medium I,4,rata4,132,224,0.81,104,False
+Beras Kualitas Medium I,4,drift12,130,174,0.78,104,False
+Beras Kualitas Medium I,4,musiman52,74,134,0.45,104,True
+Beras Kualitas Medium I,4,ses,88,170,0.54,104,False
+Beras Kualitas Medium I,8,naif,156,263,0.96,208,False
+Beras Kualitas Medium I,8,rata4,212,309,1.3,208,False
+Beras Kualitas Medium I,8,drift12,180,258,1.09,208,False
+Beras Kualitas Medium I,8,musiman52,130,193,0.79,208,True
+Beras Kualitas Medium I,8,ses,160,266,0.98,208,False
+Beras Kualitas Medium I,12,naif,239,341,1.47,312,False
+Beras Kualitas Medium I,12,rata4,274,372,1.68,312,False
+Beras Kualitas Medium I,12,drift12,188,276,1.15,312,True
+Beras Kualitas Medium I,12,musiman52,201,255,1.23,312,False
+Beras Kualitas Medium I,12,ses,242,343,1.49,312,False
+Beras Kualitas Medium II,4,naif,62,112,0.39,104,True
+Beras Kualitas Medium II,4,rata4,106,156,0.65,104,False
+Beras Kualitas Medium II,4,drift12,73,110,0.45,104,False
+Beras Kualitas Medium II,4,musiman52,66,117,0.4,104,False
+Beras Kualitas Medium II,4,ses,66,115,0.4,104,False
+Beras Kualitas Medium II,8,naif,127,190,0.78,208,False
+Beras Kualitas Medium II,8,rata4,160,224,0.99,208,False
+Beras Kualitas Medium II,8,drift12,142,205,0.88,208,False
+Beras Kualitas Medium II,8,musiman52,83,125,0.5,208,True
+Beras Kualitas Medium II,8,ses,129,192,0.8,208,False
+Beras Kualitas Medium II,12,naif,167,248,1.04,312,False
+Beras Kualitas Medium II,12,rata4,188,272,1.17,312,False
+Beras Kualitas Medium II,12,drift12,212,288,1.31,312,False
+Beras Kualitas Medium II,12,musiman52,85,124,0.52,312,True
+Beras Kualitas Medium II,12,ses,169,250,1.05,312,False
+Beras Kualitas Super I,4,naif,61,114,0.33,104,False
+Beras Kualitas Super I,4,rata4,99,151,0.53,104,False
+Beras Kualitas Super I,4,drift12,105,129,0.56,104,False
+Beras Kualitas Super I,4,musiman52,53,98,0.28,104,True
+Beras Kualitas Super I,4,ses,64,116,0.35,104,False
+Beras Kualitas Super I,8,naif,118,183,0.64,208,False
+Beras Kualitas Super I,8,rata4,153,210,0.83,208,False
+Beras Kualitas Super I,8,drift12,154,198,0.82,208,False
+Beras Kualitas Super I,8,musiman52,101,153,0.55,208,True
+Beras Kualitas Super I,8,ses,121,185,0.66,208,False
+Beras Kualitas Super I,12,naif,167,231,0.9,312,False
+Beras Kualitas Super I,12,rata4,203,259,1.11,312,False
+Beras Kualitas Super I,12,drift12,191,243,1.03,312,False
+Beras Kualitas Super I,12,musiman52,141,191,0.76,312,True
+Beras Kualitas Super I,12,ses,169,232,0.92,312,False
+Beras Kualitas Super II,4,naif,70,141,0.42,104,False
+Beras Kualitas Super II,4,rata4,108,189,0.65,104,False
+Beras Kualitas Super II,4,drift12,102,152,0.6,104,False
+Beras Kualitas Super II,4,musiman52,58,116,0.35,104,True
+Beras Kualitas Super II,4,ses,73,144,0.44,104,False
+Beras Kualitas Super II,8,naif,120,221,0.72,208,False
+Beras Kualitas Super II,8,rata4,156,257,0.94,208,False
+Beras Kualitas Super II,8,drift12,144,233,0.86,208,False
+Beras Kualitas Super II,8,musiman52,95,172,0.57,208,True
+Beras Kualitas Super II,8,ses,123,223,0.74,208,False
+Beras Kualitas Super II,12,naif,168,281,1.01,312,False
+Beras Kualitas Super II,12,rata4,193,309,1.16,312,False
+Beras Kualitas Super II,12,drift12,161,269,0.97,312,False
+Beras Kualitas Super II,12,musiman52,130,216,0.78,312,True
+Beras Kualitas Super II,12,ses,170,283,1.02,312,False
+Cabai Merah Besar,4,naif,6115,8274,15.13,104,True
+Cabai Merah Besar,4,rata4,7061,9204,17.75,104,False
+Cabai Merah Besar,4,drift12,6974,9347,17.55,104,False
+Cabai Merah Besar,4,musiman52,6238,8356,13.92,104,False
+Cabai Merah Besar,4,ses,6120,8311,15.14,104,False
+Cabai Merah Besar,8,naif,7707,10046,20.17,208,False
+Cabai Merah Besar,8,rata4,8237,10249,21.64,208,False
+Cabai Merah Besar,8,drift12,8958,12514,27.09,208,False
+Cabai Merah Besar,8,musiman52,7177,9314,17.92,208,True
+Cabai Merah Besar,8,ses,7743,10062,20.28,208,False
+Cabai Merah Besar,12,naif,8519,10726,22.04,312,True
+Cabai Merah Besar,12,rata4,8010,9877,20.45,312,False
+Cabai Merah Besar,12,drift12,12135,15846,41.45,312,False
+Cabai Merah Besar,12,musiman52,8420,11105,23.88,312,False
+Cabai Merah Besar,12,ses,8396,10565,21.68,312,False
+Cabai Merah Keriting,4,naif,6704,9235,16.67,104,True
+Cabai Merah Keriting,4,rata4,8426,10905,21.51,104,False
+Cabai Merah Keriting,4,drift12,7565,10536,18.92,104,False
+Cabai Merah Keriting,4,musiman52,6705,8570,15.97,104,False
+Cabai Merah Keriting,4,ses,6788,9262,16.92,104,False
+Cabai Merah Keriting,8,naif,9293,12661,25.28,208,True
+Cabai Merah Keriting,8,rata4,10597,13750,29.3,208,False
+Cabai Merah Keriting,8,drift12,10148,14802,32.42,208,False
+Cabai Merah Keriting,8,musiman52,8705,11274,24.37,208,False
+Cabai Merah Keriting,8,ses,9397,12703,25.58,208,False
+Cabai Merah Keriting,12,naif,10609,14403,30.77,312,False
+Cabai Merah Keriting,12,rata4,10460,13970,30.22,312,False
+Cabai Merah Keriting,12,drift12,13823,19024,52.48,312,False
+Cabai Merah Keriting,12,musiman52,8519,10980,25.54,312,True
+Cabai Merah Keriting,12,ses,10576,14338,30.69,312,False
+Cabai Rawit Hijau,4,naif,4751,5874,9.54,104,True
+Cabai Rawit Hijau,4,rata4,5754,6948,11.37,104,False
+Cabai Rawit Hijau,4,drift12,5221,6660,10.34,104,False
+Cabai Rawit Hijau,4,musiman52,8673,11661,15.72,104,False
+Cabai Rawit Hijau,4,ses,4820,5922,9.65,104,False
+Cabai Rawit Hijau,8,naif,6223,7946,12.97,208,True
+Cabai Rawit Hijau,8,rata4,6916,8740,14.28,208,False
+Cabai Rawit Hijau,8,drift12,7200,9355,15.43,208,False
+Cabai Rawit Hijau,8,musiman52,11445,13724,24.42,208,False
+Cabai Rawit Hijau,8,ses,6289,7982,13.08,208,False
+Cabai Rawit Hijau,12,naif,8067,10125,16.96,312,True
+Cabai Rawit Hijau,12,rata4,8037,10174,16.93,312,False
+Cabai Rawit Hijau,12,drift12,9303,12041,22.05,312,False
+Cabai Rawit Hijau,12,musiman52,13803,16268,32.85,312,False
+Cabai Rawit Hijau,12,ses,7995,10048,16.8,312,False
+Cabai Rawit Merah,4,naif,7924,10228,14.85,104,True
+Cabai Rawit Merah,4,rata4,11270,13576,21.26,104,False
+Cabai Rawit Merah,4,drift12,9268,11781,19.54,104,False
+Cabai Rawit Merah,4,musiman52,16513,23625,29.04,104,False
+Cabai Rawit Merah,4,ses,8092,10414,15.13,104,False
+Cabai Rawit Merah,8,naif,12737,15901,25.0,208,True
+Cabai Rawit Merah,8,rata4,14472,17372,28.09,208,False
+Cabai Rawit Merah,8,drift12,15732,19594,41.35,208,False
+Cabai Rawit Merah,8,musiman52,24835,34064,57.37,208,False
+Cabai Rawit Merah,8,ses,12769,15923,25.01,208,False
+Cabai Rawit Merah,12,naif,17134,20233,32.12,312,True
+Cabai Rawit Merah,12,rata4,18647,21105,34.21,312,False
+Cabai Rawit Merah,12,drift12,24135,29822,80.29,312,False
+Cabai Rawit Merah,12,musiman52,26822,34112,67.84,312,False
+Cabai Rawit Merah,12,ses,17239,20248,32.21,312,False
+Daging Ayam Ras Segar,4,naif,1767,2342,5.11,104,True
+Daging Ayam Ras Segar,4,rata4,2411,2924,6.88,104,False
+Daging Ayam Ras Segar,4,drift12,2182,2846,6.25,104,False
+Daging Ayam Ras Segar,4,musiman52,2148,2670,5.99,104,False
+Daging Ayam Ras Segar,4,ses,1811,2368,5.22,104,False
+Daging Ayam Ras Segar,8,naif,2445,3251,7.11,208,True
+Daging Ayam Ras Segar,8,rata4,3018,3674,8.64,208,False
+Daging Ayam Ras Segar,8,drift12,3446,4738,10.13,208,False
+Daging Ayam Ras Segar,8,musiman52,2820,3474,7.9,208,False
+Daging Ayam Ras Segar,8,ses,2471,3260,7.17,208,False
+Daging Ayam Ras Segar,12,naif,3350,4208,9.51,312,True
+Daging Ayam Ras Segar,12,rata4,3708,4343,10.48,312,False
+Daging Ayam Ras Segar,12,drift12,4792,6347,14.48,312,False
+Daging Ayam Ras Segar,12,musiman52,3305,3949,9.1,312,False
+Daging Ayam Ras Segar,12,ses,3369,4199,9.55,312,False
+Daging Sapi Kualitas 1,4,naif,1320,2736,0.87,104,True
+Daging Sapi Kualitas 1,4,rata4,2020,3464,1.32,104,False
+Daging Sapi Kualitas 1,4,drift12,2227,3022,1.41,104,False
+Daging Sapi Kualitas 1,4,musiman52,1320,2736,0.87,104,False
+Daging Sapi Kualitas 1,4,ses,1372,2768,0.9,104,False
+Daging Sapi Kualitas 1,8,naif,2256,4118,1.49,208,True
+Daging Sapi Kualitas 1,8,rata4,3215,4888,2.11,208,False
+Daging Sapi Kualitas 1,8,drift12,3996,4893,2.51,208,False
+Daging Sapi Kualitas 1,8,musiman52,2333,4142,1.54,208,False
+Daging Sapi Kualitas 1,8,ses,2312,4153,1.52,208,False
+Daging Sapi Kualitas 1,12,naif,4276,6327,2.82,312,True
+Daging Sapi Kualitas 1,12,rata4,4683,6434,3.12,312,False
+Daging Sapi Kualitas 1,12,drift12,6581,8635,4.07,312,False
+Daging Sapi Kualitas 1,12,musiman52,4499,6421,2.99,312,False
+Daging Sapi Kualitas 1,12,ses,4275,6242,2.83,312,False
+Daging Sapi Kualitas 2,4,naif,1394,3049,0.97,104,True
+Daging Sapi Kualitas 2,4,rata4,2231,3967,1.55,104,False
+Daging Sapi Kualitas 2,4,drift12,2403,3297,1.6,104,False
+Daging Sapi Kualitas 2,4,musiman52,1394,3049,0.97,104,False
+Daging Sapi Kualitas 2,4,ses,1456,3097,1.01,104,False
+Daging Sapi Kualitas 2,8,naif,2510,4707,1.76,208,True
+Daging Sapi Kualitas 2,8,rata4,3611,5612,2.52,208,False
+Daging Sapi Kualitas 2,8,drift12,4269,5352,2.81,208,False
+Daging Sapi Kualitas 2,8,musiman52,2590,4725,1.82,208,False
+Daging Sapi Kualitas 2,8,ses,2576,4755,1.8,208,False
+Daging Sapi Kualitas 2,12,naif,4673,6957,3.29,312,True
+Daging Sapi Kualitas 2,12,rata4,5204,7226,3.68,312,False
+Daging Sapi Kualitas 2,12,drift12,6951,8906,4.53,312,False
+Daging Sapi Kualitas 2,12,musiman52,4920,7078,3.47,312,False
+Daging Sapi Kualitas 2,12,ses,4688,6898,3.3,312,False
+Gula Pasir Kualitas Premium,4,naif,68,102,0.35,104,True
+Gula Pasir Kualitas Premium,4,rata4,104,128,0.54,104,False
+Gula Pasir Kualitas Premium,4,drift12,71,92,0.36,104,False
+Gula Pasir Kualitas Premium,4,musiman52,65,101,0.34,104,False
+Gula Pasir Kualitas Premium,4,ses,71,102,0.37,104,False
+Gula Pasir Kualitas Premium,8,naif,136,189,0.7,208,True
+Gula Pasir Kualitas Premium,8,rata4,150,191,0.77,208,False
+Gula Pasir Kualitas Premium,8,drift12,208,328,1.06,208,False
+Gula Pasir Kualitas Premium,8,musiman52,137,191,0.71,208,False
+Gula Pasir Kualitas Premium,8,ses,137,189,0.7,208,False
+Gula Pasir Kualitas Premium,12,naif,185,258,0.95,312,True
+Gula Pasir Kualitas Premium,12,rata4,210,285,1.09,312,False
+Gula Pasir Kualitas Premium,12,drift12,367,505,1.86,312,False
+Gula Pasir Kualitas Premium,12,musiman52,187,254,0.97,312,False
+Gula Pasir Kualitas Premium,12,ses,186,257,0.96,312,False
+Gula Pasir Lokal,4,naif,170,308,0.96,104,True
+Gula Pasir Lokal,4,rata4,262,367,1.47,104,False
+Gula Pasir Lokal,4,drift12,206,316,1.16,104,False
+Gula Pasir Lokal,4,musiman52,251,387,1.44,104,False
+Gula Pasir Lokal,4,ses,176,309,0.99,104,False
+Gula Pasir Lokal,8,naif,334,498,1.87,208,True
+Gula Pasir Lokal,8,rata4,448,593,2.49,208,False
+Gula Pasir Lokal,8,drift12,426,602,2.39,208,False
+Gula Pasir Lokal,8,musiman52,424,560,2.43,208,False
+Gula Pasir Lokal,8,ses,343,504,1.92,208,False
+Gula Pasir Lokal,12,naif,509,679,2.82,312,True
+Gula Pasir Lokal,12,rata4,560,700,3.12,312,False
+Gula Pasir Lokal,12,drift12,782,1063,4.29,312,False
+Gula Pasir Lokal,12,musiman52,539,667,3.06,312,False
+Gula Pasir Lokal,12,ses,513,678,2.85,312,False
+Minyak Goreng Curah,4,naif,161,257,0.75,104,True
+Minyak Goreng Curah,4,rata4,251,359,1.17,104,False
+Minyak Goreng Curah,4,drift12,269,370,1.27,104,False
+Minyak Goreng Curah,4,musiman52,241,388,1.13,104,False
+Minyak Goreng Curah,4,ses,168,263,0.79,104,False
+Minyak Goreng Curah,8,naif,296,427,1.37,208,True
+Minyak Goreng Curah,8,rata4,368,504,1.69,208,False
+Minyak Goreng Curah,8,drift12,657,911,2.99,208,False
+Minyak Goreng Curah,8,musiman52,400,559,1.86,208,False
+Minyak Goreng Curah,8,ses,301,432,1.39,208,False
+Minyak Goreng Curah,12,naif,417,564,1.91,312,True
+Minyak Goreng Curah,12,rata4,541,693,2.5,312,False
+Minyak Goreng Curah,12,drift12,1161,1536,5.13,312,False
+Minyak Goreng Curah,12,musiman52,534,693,2.46,312,False
+Minyak Goreng Curah,12,ses,425,570,1.95,312,False
+Minyak Goreng Kemasan Bermerk 1,4,naif,54,109,0.23,104,True
+Minyak Goreng Kemasan Bermerk 1,4,rata4,80,119,0.33,104,False
+Minyak Goreng Kemasan Bermerk 1,4,drift12,128,211,0.53,104,False
+Minyak Goreng Kemasan Bermerk 1,4,musiman52,81,141,0.33,104,False
+Minyak Goreng Kemasan Bermerk 1,4,ses,56,108,0.23,104,False
+Minyak Goreng Kemasan Bermerk 1,8,naif,112,182,0.47,208,True
+Minyak Goreng Kemasan Bermerk 1,8,rata4,145,201,0.61,208,False
+Minyak Goreng Kemasan Bermerk 1,8,drift12,297,441,1.21,208,False
+Minyak Goreng Kemasan Bermerk 1,8,musiman52,154,227,0.64,208,False
+Minyak Goreng Kemasan Bermerk 1,8,ses,114,181,0.48,208,False
+Minyak Goreng Kemasan Bermerk 1,12,naif,209,339,0.89,312,True
+Minyak Goreng Kemasan Bermerk 1,12,rata4,293,470,1.26,312,False
+Minyak Goreng Kemasan Bermerk 1,12,drift12,508,714,2.05,312,False
+Minyak Goreng Kemasan Bermerk 1,12,musiman52,305,447,1.3,312,False
+Minyak Goreng Kemasan Bermerk 1,12,ses,215,347,0.91,312,False
+Minyak Goreng Kemasan Bermerk 2,4,naif,63,155,0.28,104,True
+Minyak Goreng Kemasan Bermerk 2,4,rata4,101,184,0.44,104,False
+Minyak Goreng Kemasan Bermerk 2,4,drift12,205,294,0.88,104,False
+Minyak Goreng Kemasan Bermerk 2,4,musiman52,145,260,0.64,104,False
+Minyak Goreng Kemasan Bermerk 2,4,ses,66,155,0.29,104,False
+Minyak Goreng Kemasan Bermerk 2,8,naif,130,226,0.57,208,True
+Minyak Goreng Kemasan Bermerk 2,8,rata4,209,307,0.91,208,False
+Minyak Goreng Kemasan Bermerk 2,8,drift12,449,610,1.89,208,False
+Minyak Goreng Kemasan Bermerk 2,8,musiman52,263,362,1.15,208,False
+Minyak Goreng Kemasan Bermerk 2,8,ses,135,228,0.59,208,False
+Minyak Goreng Kemasan Bermerk 2,12,naif,337,552,1.52,312,True
+Minyak Goreng Kemasan Bermerk 2,12,rata4,470,713,2.14,312,False
+Minyak Goreng Kemasan Bermerk 2,12,drift12,702,940,2.94,312,False
+Minyak Goreng Kemasan Bermerk 2,12,musiman52,478,655,2.15,312,False
+Minyak Goreng Kemasan Bermerk 2,12,ses,347,563,1.56,312,False
+Telur Ayam Ras Segar,4,naif,1042,1338,4.08,104,True
+Telur Ayam Ras Segar,4,rata4,966,1233,3.74,104,False
+Telur Ayam Ras Segar,4,drift12,1264,1612,5.11,104,False
+Telur Ayam Ras Segar,4,musiman52,1284,1586,4.97,104,False
+Telur Ayam Ras Segar,4,ses,1036,1320,4.05,104,False
+Telur Ayam Ras Segar,8,naif,1226,1501,4.69,208,True
+Telur Ayam Ras Segar,8,rata4,1245,1567,4.65,208,False
+Telur Ayam Ras Segar,8,drift12,1643,2024,6.6,208,False
+Telur Ayam Ras Segar,8,musiman52,1635,2027,6.12,208,False
+Telur Ayam Ras Segar,8,ses,1221,1486,4.67,208,False
+Telur Ayam Ras Segar,12,naif,1531,1953,5.65,312,True
+Telur Ayam Ras Segar,12,rata4,1555,2024,5.62,312,False
+Telur Ayam Ras Segar,12,drift12,2084,2695,8.47,312,False
+Telur Ayam Ras Segar,12,musiman52,1846,2279,6.78,312,False
+Telur Ayam Ras Segar,12,ses,1523,1943,5.61,312,False

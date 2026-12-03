@@ -1,0 +1,577 @@
+komoditas,horizon_minggu,minggu_ke,peran,akhir_minggu,perkiraan,batas_bawah_80,batas_atas_80,model,mape_uji_persen,harga_minggu_terakhir
+Bawang Merah Ukuran Sedang,8,1,dipakai,2026-12-04,31900,29919,33581,naif,12.76,31900
+Bawang Merah Ukuran Sedang,8,2,dipakai,2026-12-11,31900,27113,34878,naif,12.76,31900
+Bawang Merah Ukuran Sedang,8,3,dipakai,2026-12-18,31900,25620,36088,naif,12.76,31900
+Bawang Merah Ukuran Sedang,8,4,dipakai,2026-12-25,31900,24307,37300,naif,12.76,31900
+Bawang Merah Ukuran Sedang,8,5,dipakai,2027-01-01,31900,23389,38468,naif,12.76,31900
+Bawang Merah Ukuran Sedang,8,6,dipakai,2027-01-08,31900,22095,38736,naif,12.76,31900
+Bawang Merah Ukuran Sedang,8,7,dipakai,2027-01-15,31900,20902,37423,naif,12.76,31900
+Bawang Merah Ukuran Sedang,8,8,dipakai,2027-01-22,31900,20000,36266,naif,12.76,31900
+Bawang Merah Ukuran Sedang,12,1,dipakai,2026-12-04,31900,29919,33461,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,2,dipakai,2026-12-11,31900,27113,34771,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,3,dipakai,2026-12-18,31900,25620,36088,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,4,dipakai,2026-12-25,31900,24307,37300,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,5,dipakai,2027-01-01,31900,23389,38468,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,6,dipakai,2027-01-08,31900,22095,38736,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,7,dipakai,2027-01-15,31900,20902,38274,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,8,dipakai,2027-01-22,31900,20000,39347,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,9,dipakai,2027-01-29,31900,19648,39347,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,10,dipakai,2027-02-05,31900,18966,38848,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,11,dipakai,2027-02-12,31900,18631,39043,naif,15.63,31900
+Bawang Merah Ukuran Sedang,12,12,dipakai,2027-02-19,31900,18504,37997,naif,15.63,31900
+Bawang Putih Ukuran Sedang,8,1,dipakai,2026-12-04,36500,36036,37202,naif,4.54,36500
+Bawang Putih Ukuran Sedang,8,2,dipakai,2026-12-11,36500,35391,37290,naif,4.54,36500
+Bawang Putih Ukuran Sedang,8,3,dipakai,2026-12-18,36500,35055,40277,naif,4.54,36500
+Bawang Putih Ukuran Sedang,8,4,dipakai,2026-12-25,36500,34785,42864,naif,4.54,36500
+Bawang Putih Ukuran Sedang,8,5,dipakai,2027-01-01,36500,34592,43249,naif,4.54,36500
+Bawang Putih Ukuran Sedang,8,6,dipakai,2027-01-08,36500,34492,43060,naif,4.54,36500
+Bawang Putih Ukuran Sedang,8,7,dipakai,2027-01-15,36500,34749,43299,naif,4.54,36500
+Bawang Putih Ukuran Sedang,8,8,dipakai,2027-01-22,36500,34813,43304,naif,4.54,36500
+Bawang Putih Ukuran Sedang,12,1,dipakai,2026-12-04,36500,35854,37491,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,2,dipakai,2026-12-11,36500,35292,37708,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,3,dipakai,2026-12-18,36500,35000,40277,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,4,dipakai,2026-12-25,36500,34555,42864,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,5,dipakai,2027-01-01,36500,34322,43249,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,6,dipakai,2027-01-08,36500,34241,43060,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,7,dipakai,2027-01-15,36500,34164,43299,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,8,dipakai,2027-01-22,36500,34439,43304,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,9,dipakai,2027-01-29,36500,34361,43103,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,10,dipakai,2027-02-05,36500,34407,42836,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,11,dipakai,2027-02-12,36500,34681,42220,naif,5.95,36500
+Bawang Putih Ukuran Sedang,12,12,dipakai,2027-02-19,36500,34884,41875,naif,5.95,36500
+Beras Kualitas Bawah I,8,1,dipakai,2026-12-04,16500,16500,16626,musiman52,0.48,16500
+Beras Kualitas Bawah I,8,2,dipakai,2026-12-11,16500,16500,16653,musiman52,0.48,16500
+Beras Kualitas Bawah I,8,3,dipakai,2026-12-18,16500,16414,16653,musiman52,0.48,16500
+Beras Kualitas Bawah I,8,4,dipakai,2026-12-25,16500,16327,16653,musiman52,0.48,16500
+Beras Kualitas Bawah I,8,5,dipakai,2027-01-01,16500,16327,16653,musiman52,0.48,16500
+Beras Kualitas Bawah I,8,6,dipakai,2027-01-08,16500,16327,16653,musiman52,0.48,16500
+Beras Kualitas Bawah I,8,7,dipakai,2027-01-15,16500,16327,16653,musiman52,0.48,16500
+Beras Kualitas Bawah I,8,8,dipakai,2027-01-22,16500,16327,16653,musiman52,0.48,16500
+Beras Kualitas Bawah I,8,1,pembanding_naif,2026-12-04,16500,16500,16627,naif,0.68,16500
+Beras Kualitas Bawah I,8,2,pembanding_naif,2026-12-11,16500,16500,16656,naif,0.68,16500
+Beras Kualitas Bawah I,8,3,pembanding_naif,2026-12-18,16500,16500,16754,naif,0.68,16500
+Beras Kualitas Bawah I,8,4,pembanding_naif,2026-12-25,16500,16500,16758,naif,0.68,16500
+Beras Kualitas Bawah I,8,5,pembanding_naif,2027-01-01,16500,16500,16808,naif,0.68,16500
+Beras Kualitas Bawah I,8,6,pembanding_naif,2027-01-08,16500,16500,16859,naif,0.68,16500
+Beras Kualitas Bawah I,8,7,pembanding_naif,2027-01-15,16500,16500,16938,naif,0.68,16500
+Beras Kualitas Bawah I,8,8,pembanding_naif,2027-01-22,16500,16500,17016,naif,0.68,16500
+Beras Kualitas Bawah I,12,1,dipakai,2026-12-04,16500,16500,16626,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,2,dipakai,2026-12-11,16500,16500,16656,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,3,dipakai,2026-12-18,16500,16414,16657,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,4,dipakai,2026-12-25,16500,16327,16657,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,5,dipakai,2027-01-01,16500,16327,16657,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,6,dipakai,2027-01-08,16500,16327,16657,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,7,dipakai,2027-01-15,16500,16327,16668,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,8,dipakai,2027-01-22,16500,16327,16716,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,9,dipakai,2027-01-29,16500,16327,16758,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,10,dipakai,2027-02-05,16500,16327,16762,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,11,dipakai,2027-02-12,16500,16327,16762,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,12,dipakai,2027-02-19,16500,16327,16762,musiman52,0.66,16500
+Beras Kualitas Bawah I,12,1,pembanding_naif,2026-12-04,16500,16500,16627,naif,1.09,16500
+Beras Kualitas Bawah I,12,2,pembanding_naif,2026-12-11,16500,16500,16657,naif,1.09,16500
+Beras Kualitas Bawah I,12,3,pembanding_naif,2026-12-18,16500,16500,16754,naif,1.09,16500
+Beras Kualitas Bawah I,12,4,pembanding_naif,2026-12-25,16500,16500,16758,naif,1.09,16500
+Beras Kualitas Bawah I,12,5,pembanding_naif,2027-01-01,16500,16500,16808,naif,1.09,16500
+Beras Kualitas Bawah I,12,6,pembanding_naif,2027-01-08,16500,16500,16859,naif,1.09,16500
+Beras Kualitas Bawah I,12,7,pembanding_naif,2027-01-15,16500,16500,16938,naif,1.09,16500
+Beras Kualitas Bawah I,12,8,pembanding_naif,2027-01-22,16500,16541,17016,naif,1.09,16500
+Beras Kualitas Bawah I,12,9,pembanding_naif,2027-01-29,16500,16593,17016,naif,1.09,16500
+Beras Kualitas Bawah I,12,10,pembanding_naif,2027-02-05,16500,16604,17016,naif,1.09,16500
+Beras Kualitas Bawah I,12,11,pembanding_naif,2027-02-12,16500,16604,17016,naif,1.09,16500
+Beras Kualitas Bawah I,12,12,pembanding_naif,2027-02-19,16500,16604,17016,naif,1.09,16500
+Beras Kualitas Bawah II,4,1,pembanding_naif,2026-12-04,15750,15750,15900,naif,0.5,15750
+Beras Kualitas Bawah II,4,2,pembanding_naif,2026-12-11,15750,15750,15986,naif,0.5,15750
+Beras Kualitas Bawah II,4,3,pembanding_naif,2026-12-18,15750,15750,16132,naif,0.5,15750
+Beras Kualitas Bawah II,4,4,pembanding_naif,2026-12-25,15750,15750,16170,naif,0.5,15750
+Beras Kualitas Bawah II,8,1,dipakai,2026-12-04,15750,15703,15900,musiman52,0.52,15750
+Beras Kualitas Bawah II,8,2,dipakai,2026-12-11,15750,15594,15946,musiman52,0.52,15750
+Beras Kualitas Bawah II,8,3,dipakai,2026-12-18,15750,15584,15935,musiman52,0.52,15750
+Beras Kualitas Bawah II,8,4,dipakai,2026-12-25,15750,15604,15935,musiman52,0.52,15750
+Beras Kualitas Bawah II,8,5,dipakai,2027-01-01,15750,15604,15935,musiman52,0.52,15750
+Beras Kualitas Bawah II,8,6,dipakai,2027-01-08,15750,15584,15935,musiman52,0.52,15750
+Beras Kualitas Bawah II,8,7,dipakai,2027-01-15,15750,15604,15935,musiman52,0.52,15750
+Beras Kualitas Bawah II,8,8,dipakai,2027-01-22,15750,15594,15935,musiman52,0.52,15750
+Beras Kualitas Bawah II,8,1,pembanding_naif,2026-12-04,15750,15729,15908,naif,1.0,15750
+Beras Kualitas Bawah II,8,2,pembanding_naif,2026-12-11,15750,15713,15986,naif,1.0,15750
+Beras Kualitas Bawah II,8,3,pembanding_naif,2026-12-18,15750,15656,16132,naif,1.0,15750
+Beras Kualitas Bawah II,8,4,pembanding_naif,2026-12-25,15750,15656,16170,naif,1.0,15750
+Beras Kualitas Bawah II,8,5,pembanding_naif,2027-01-01,15750,15656,16244,naif,1.0,15750
+Beras Kualitas Bawah II,8,6,pembanding_naif,2027-01-08,15750,15672,16345,naif,1.0,15750
+Beras Kualitas Bawah II,8,7,pembanding_naif,2027-01-15,15750,15682,16456,naif,1.0,15750
+Beras Kualitas Bawah II,8,8,pembanding_naif,2027-01-22,15750,15682,16538,naif,1.0,15750
+Beras Kualitas Bawah II,12,1,dipakai,2026-12-04,15750,15703,15900,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,2,dipakai,2026-12-11,15750,15594,15946,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,3,dipakai,2026-12-18,15750,15584,15946,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,4,dipakai,2026-12-25,15750,15604,15946,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,5,dipakai,2027-01-01,15750,15604,15957,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,6,dipakai,2027-01-08,15750,15584,15946,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,7,dipakai,2027-01-15,15750,15604,15935,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,8,dipakai,2027-01-22,15750,15594,15935,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,9,dipakai,2027-01-29,15750,15604,15962,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,10,dipakai,2027-02-05,15750,15604,15935,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,11,dipakai,2027-02-12,15750,15604,15935,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,12,dipakai,2027-02-19,15750,15604,15935,musiman52,0.61,15750
+Beras Kualitas Bawah II,12,1,pembanding_naif,2026-12-04,15750,15729,15908,naif,1.42,15750
+Beras Kualitas Bawah II,12,2,pembanding_naif,2026-12-11,15750,15713,15986,naif,1.42,15750
+Beras Kualitas Bawah II,12,3,pembanding_naif,2026-12-18,15750,15656,16132,naif,1.42,15750
+Beras Kualitas Bawah II,12,4,pembanding_naif,2026-12-25,15750,15656,16170,naif,1.42,15750
+Beras Kualitas Bawah II,12,5,pembanding_naif,2027-01-01,15750,15656,16244,naif,1.42,15750
+Beras Kualitas Bawah II,12,6,pembanding_naif,2027-01-08,15750,15672,16345,naif,1.42,15750
+Beras Kualitas Bawah II,12,7,pembanding_naif,2027-01-15,15750,15682,16456,naif,1.42,15750
+Beras Kualitas Bawah II,12,8,pembanding_naif,2027-01-22,15750,15682,16538,naif,1.42,15750
+Beras Kualitas Bawah II,12,9,pembanding_naif,2027-01-29,15750,15656,16538,naif,1.42,15750
+Beras Kualitas Bawah II,12,10,pembanding_naif,2027-02-05,15750,15656,16538,naif,1.42,15750
+Beras Kualitas Bawah II,12,11,pembanding_naif,2027-02-12,15750,15656,16538,naif,1.42,15750
+Beras Kualitas Bawah II,12,12,pembanding_naif,2027-02-19,15750,15656,16538,naif,1.42,15750
+Beras Kualitas Medium I,4,1,pembanding_naif,2026-12-04,17000,17000,17130,naif,0.51,17000
+Beras Kualitas Medium I,4,2,pembanding_naif,2026-12-11,17000,17000,17256,naif,0.51,17000
+Beras Kualitas Medium I,4,3,pembanding_naif,2026-12-18,17000,17000,17312,naif,0.51,17000
+Beras Kualitas Medium I,4,4,pembanding_naif,2026-12-25,17000,17000,17515,naif,0.51,17000
+Beras Kualitas Medium I,8,1,dipakai,2026-12-04,17000,17000,17158,musiman52,0.79,17000
+Beras Kualitas Medium I,8,2,dipakai,2026-12-11,17000,17000,17183,musiman52,0.79,17000
+Beras Kualitas Medium I,8,3,dipakai,2026-12-18,17000,17000,17230,musiman52,0.79,17000
+Beras Kualitas Medium I,8,4,dipakai,2026-12-25,17000,17000,17274,musiman52,0.79,17000
+Beras Kualitas Medium I,8,5,dipakai,2027-01-01,17000,17000,17320,musiman52,0.79,17000
+Beras Kualitas Medium I,8,6,dipakai,2027-01-08,17000,17000,17425,musiman52,0.79,17000
+Beras Kualitas Medium I,8,7,dipakai,2027-01-15,17000,17000,17505,musiman52,0.79,17000
+Beras Kualitas Medium I,8,8,dipakai,2027-01-22,17000,17000,17505,musiman52,0.79,17000
+Beras Kualitas Medium I,8,1,pembanding_naif,2026-12-04,17000,17000,17158,naif,0.96,17000
+Beras Kualitas Medium I,8,2,pembanding_naif,2026-12-11,17000,17000,17256,naif,0.96,17000
+Beras Kualitas Medium I,8,3,pembanding_naif,2026-12-18,17000,17000,17312,naif,0.96,17000
+Beras Kualitas Medium I,8,4,pembanding_naif,2026-12-25,17000,17000,17515,naif,0.96,17000
+Beras Kualitas Medium I,8,5,pembanding_naif,2027-01-01,17000,17000,17519,naif,0.96,17000
+Beras Kualitas Medium I,8,6,pembanding_naif,2027-01-08,17000,17000,17573,naif,0.96,17000
+Beras Kualitas Medium I,8,7,pembanding_naif,2027-01-15,17000,17000,17703,naif,0.96,17000
+Beras Kualitas Medium I,8,8,pembanding_naif,2027-01-22,17000,17000,17785,naif,0.96,17000
+Beras Kualitas Medium I,12,1,dipakai,2026-12-04,17021,16999,17170,drift12,1.15,17000
+Beras Kualitas Medium I,12,2,dipakai,2026-12-11,17042,16998,17238,drift12,1.15,17000
+Beras Kualitas Medium I,12,3,dipakai,2026-12-18,17062,16997,17332,drift12,1.15,17000
+Beras Kualitas Medium I,12,4,dipakai,2026-12-25,17083,16996,17513,drift12,1.15,17000
+Beras Kualitas Medium I,12,5,dipakai,2027-01-01,17104,16995,17549,drift12,1.15,17000
+Beras Kualitas Medium I,12,6,dipakai,2027-01-08,17125,16994,17613,drift12,1.15,17000
+Beras Kualitas Medium I,12,7,dipakai,2027-01-15,17146,16993,17751,drift12,1.15,17000
+Beras Kualitas Medium I,12,8,dipakai,2027-01-22,17167,17054,17886,drift12,1.15,17000
+Beras Kualitas Medium I,12,9,dipakai,2027-01-29,17188,17076,17898,drift12,1.15,17000
+Beras Kualitas Medium I,12,10,dipakai,2027-02-05,17208,17112,17911,drift12,1.15,17000
+Beras Kualitas Medium I,12,11,dipakai,2027-02-12,17229,17139,17923,drift12,1.15,17000
+Beras Kualitas Medium I,12,12,dipakai,2027-02-19,17250,17166,17936,drift12,1.15,17000
+Beras Kualitas Medium I,12,1,pembanding_naif,2026-12-04,17000,17000,17158,naif,1.47,17000
+Beras Kualitas Medium I,12,2,pembanding_naif,2026-12-11,17000,17000,17256,naif,1.47,17000
+Beras Kualitas Medium I,12,3,pembanding_naif,2026-12-18,17000,17000,17312,naif,1.47,17000
+Beras Kualitas Medium I,12,4,pembanding_naif,2026-12-25,17000,17000,17515,naif,1.47,17000
+Beras Kualitas Medium I,12,5,pembanding_naif,2027-01-01,17000,17000,17519,naif,1.47,17000
+Beras Kualitas Medium I,12,6,pembanding_naif,2027-01-08,17000,17000,17573,naif,1.47,17000
+Beras Kualitas Medium I,12,7,pembanding_naif,2027-01-15,17000,17000,17703,naif,1.47,17000
+Beras Kualitas Medium I,12,8,pembanding_naif,2027-01-22,17000,17042,17785,naif,1.47,17000
+Beras Kualitas Medium I,12,9,pembanding_naif,2027-01-29,17000,17094,17785,naif,1.47,17000
+Beras Kualitas Medium I,12,10,pembanding_naif,2027-02-05,17000,17105,17785,naif,1.47,17000
+Beras Kualitas Medium I,12,11,pembanding_naif,2027-02-12,17000,17105,17785,naif,1.47,17000
+Beras Kualitas Medium I,12,12,pembanding_naif,2027-02-19,17000,17105,17785,naif,1.47,17000
+Beras Kualitas Medium II,8,1,dipakai,2026-12-04,16650,16594,16747,musiman52,0.5,16650
+Beras Kualitas Medium II,8,2,dipakai,2026-12-11,16650,16542,16802,musiman52,0.5,16650
+Beras Kualitas Medium II,8,3,dipakai,2026-12-18,16650,16506,16801,musiman52,0.5,16650
+Beras Kualitas Medium II,8,4,dipakai,2026-12-25,16650,16472,16800,musiman52,0.5,16650
+Beras Kualitas Medium II,8,5,dipakai,2027-01-01,16650,16469,16800,musiman52,0.5,16650
+Beras Kualitas Medium II,8,6,dipakai,2027-01-08,16650,16420,16804,musiman52,0.5,16650
+Beras Kualitas Medium II,8,7,dipakai,2027-01-15,16650,16465,16804,musiman52,0.5,16650
+Beras Kualitas Medium II,8,8,dipakai,2027-01-22,16650,16493,16804,musiman52,0.5,16650
+Beras Kualitas Medium II,8,1,pembanding_naif,2026-12-04,16650,16650,16753,naif,0.78,16650
+Beras Kualitas Medium II,8,2,pembanding_naif,2026-12-11,16650,16619,16804,naif,0.78,16650
+Beras Kualitas Medium II,8,3,pembanding_naif,2026-12-18,16650,16573,16906,naif,0.78,16650
+Beras Kualitas Medium II,8,4,pembanding_naif,2026-12-25,16650,16542,16910,naif,0.78,16650
+Beras Kualitas Medium II,8,5,pembanding_naif,2027-01-01,16650,16542,16960,naif,0.78,16650
+Beras Kualitas Medium II,8,6,pembanding_naif,2027-01-08,16650,16542,17013,naif,0.78,16650
+Beras Kualitas Medium II,8,7,pembanding_naif,2027-01-15,16650,16542,17115,naif,0.78,16650
+Beras Kualitas Medium II,8,8,pembanding_naif,2027-01-22,16650,16542,17170,naif,0.78,16650
+Beras Kualitas Medium II,12,1,dipakai,2026-12-04,16650,16637,16748,musiman52,0.52,16650
+Beras Kualitas Medium II,12,2,dipakai,2026-12-11,16650,16548,16804,musiman52,0.52,16650
+Beras Kualitas Medium II,12,3,dipakai,2026-12-18,16650,16506,16806,musiman52,0.52,16650
+Beras Kualitas Medium II,12,4,dipakai,2026-12-25,16650,16472,16806,musiman52,0.52,16650
+Beras Kualitas Medium II,12,5,dipakai,2027-01-01,16650,16469,16803,musiman52,0.52,16650
+Beras Kualitas Medium II,12,6,dipakai,2027-01-08,16650,16420,16806,musiman52,0.52,16650
+Beras Kualitas Medium II,12,7,dipakai,2027-01-15,16650,16465,16803,musiman52,0.52,16650
+Beras Kualitas Medium II,12,8,dipakai,2027-01-22,16650,16493,16803,musiman52,0.52,16650
+Beras Kualitas Medium II,12,9,dipakai,2027-01-29,16650,16514,16803,musiman52,0.52,16650
+Beras Kualitas Medium II,12,10,dipakai,2027-02-05,16650,16514,16803,musiman52,0.52,16650
+Beras Kualitas Medium II,12,11,dipakai,2027-02-12,16713,16577,16867,musiman52,0.52,16650
+Beras Kualitas Medium II,12,12,dipakai,2027-02-19,16809,16671,16963,musiman52,0.52,16650
+Beras Kualitas Medium II,12,1,pembanding_naif,2026-12-04,16650,16650,16753,naif,1.04,16650
+Beras Kualitas Medium II,12,2,pembanding_naif,2026-12-11,16650,16619,16806,naif,1.04,16650
+Beras Kualitas Medium II,12,3,pembanding_naif,2026-12-18,16650,16573,16906,naif,1.04,16650
+Beras Kualitas Medium II,12,4,pembanding_naif,2026-12-25,16650,16542,16910,naif,1.04,16650
+Beras Kualitas Medium II,12,5,pembanding_naif,2027-01-01,16650,16526,16960,naif,1.04,16650
+Beras Kualitas Medium II,12,6,pembanding_naif,2027-01-08,16650,16526,17013,naif,1.04,16650
+Beras Kualitas Medium II,12,7,pembanding_naif,2027-01-15,16650,16526,17115,naif,1.04,16650
+Beras Kualitas Medium II,12,8,pembanding_naif,2027-01-22,16650,16526,17170,naif,1.04,16650
+Beras Kualitas Medium II,12,9,pembanding_naif,2027-01-29,16650,16526,17170,naif,1.04,16650
+Beras Kualitas Medium II,12,10,pembanding_naif,2027-02-05,16650,16526,17170,naif,1.04,16650
+Beras Kualitas Medium II,12,11,pembanding_naif,2027-02-12,16650,16526,17217,naif,1.04,16650
+Beras Kualitas Medium II,12,12,pembanding_naif,2027-02-19,16650,16526,17295,naif,1.04,16650
+Beras Kualitas Super I,4,1,pembanding_naif,2026-12-04,18900,18900,19027,naif,0.33,18900
+Beras Kualitas Super I,4,2,pembanding_naif,2026-12-11,18900,18900,19064,naif,0.33,18900
+Beras Kualitas Super I,4,3,pembanding_naif,2026-12-18,18900,18900,19153,naif,0.33,18900
+Beras Kualitas Super I,4,4,pembanding_naif,2026-12-25,18900,18900,19157,naif,0.33,18900
+Beras Kualitas Super I,8,1,dipakai,2026-12-04,18900,18900,19053,musiman52,0.55,18900
+Beras Kualitas Super I,8,2,dipakai,2026-12-11,18900,18900,19065,musiman52,0.55,18900
+Beras Kualitas Super I,8,3,dipakai,2026-12-18,18900,18900,19071,musiman52,0.55,18900
+Beras Kualitas Super I,8,4,dipakai,2026-12-25,18900,18900,19142,musiman52,0.55,18900
+Beras Kualitas Super I,8,5,dipakai,2027-01-01,18900,18900,19150,musiman52,0.55,18900
+Beras Kualitas Super I,8,6,dipakai,2027-01-08,18900,18900,19192,musiman52,0.55,18900
+Beras Kualitas Super I,8,7,dipakai,2027-01-15,18900,18900,19268,musiman52,0.55,18900
+Beras Kualitas Super I,8,8,dipakai,2027-01-22,18900,18900,19304,musiman52,0.55,18900
+Beras Kualitas Super I,8,1,pembanding_naif,2026-12-04,18900,18900,19053,naif,0.64,18900
+Beras Kualitas Super I,8,2,pembanding_naif,2026-12-11,18900,18900,19065,naif,0.64,18900
+Beras Kualitas Super I,8,3,pembanding_naif,2026-12-18,18900,18900,19153,naif,0.64,18900
+Beras Kualitas Super I,8,4,pembanding_naif,2026-12-25,18900,18900,19157,naif,0.64,18900
+Beras Kualitas Super I,8,5,pembanding_naif,2027-01-01,18900,18900,19207,naif,0.64,18900
+Beras Kualitas Super I,8,6,pembanding_naif,2027-01-08,18900,18900,19258,naif,0.64,18900
+Beras Kualitas Super I,8,7,pembanding_naif,2027-01-15,18900,18900,19337,naif,0.64,18900
+Beras Kualitas Super I,8,8,pembanding_naif,2027-01-22,18900,18900,19414,naif,0.64,18900
+Beras Kualitas Super I,12,1,dipakai,2026-12-04,18900,18900,19053,musiman52,0.76,18900
+Beras Kualitas Super I,12,2,dipakai,2026-12-11,18900,18900,19065,musiman52,0.76,18900
+Beras Kualitas Super I,12,3,dipakai,2026-12-18,18900,18900,19071,musiman52,0.76,18900
+Beras Kualitas Super I,12,4,dipakai,2026-12-25,18900,18900,19142,musiman52,0.76,18900
+Beras Kualitas Super I,12,5,dipakai,2027-01-01,18900,18900,19150,musiman52,0.76,18900
+Beras Kualitas Super I,12,6,dipakai,2027-01-08,18900,18900,19192,musiman52,0.76,18900
+Beras Kualitas Super I,12,7,dipakai,2027-01-15,18900,18900,19268,musiman52,0.76,18900
+Beras Kualitas Super I,12,8,dipakai,2027-01-22,18900,18900,19304,musiman52,0.76,18900
+Beras Kualitas Super I,12,9,dipakai,2027-01-29,18900,18900,19304,musiman52,0.76,18900
+Beras Kualitas Super I,12,10,dipakai,2027-02-05,18900,18900,19304,musiman52,0.76,18900
+Beras Kualitas Super I,12,11,dipakai,2027-02-12,18900,18900,19304,musiman52,0.76,18900
+Beras Kualitas Super I,12,12,dipakai,2027-02-19,18900,19012,19304,musiman52,0.76,18900
+Beras Kualitas Super I,12,1,pembanding_naif,2026-12-04,18900,18900,19053,naif,0.9,18900
+Beras Kualitas Super I,12,2,pembanding_naif,2026-12-11,18900,18900,19065,naif,0.9,18900
+Beras Kualitas Super I,12,3,pembanding_naif,2026-12-18,18900,18900,19153,naif,0.9,18900
+Beras Kualitas Super I,12,4,pembanding_naif,2026-12-25,18900,18900,19157,naif,0.9,18900
+Beras Kualitas Super I,12,5,pembanding_naif,2027-01-01,18900,18900,19207,naif,0.9,18900
+Beras Kualitas Super I,12,6,pembanding_naif,2027-01-08,18900,18900,19258,naif,0.9,18900
+Beras Kualitas Super I,12,7,pembanding_naif,2027-01-15,18900,18900,19337,naif,0.9,18900
+Beras Kualitas Super I,12,8,pembanding_naif,2027-01-22,18900,18900,19414,naif,0.9,18900
+Beras Kualitas Super I,12,9,pembanding_naif,2027-01-29,18900,18900,19414,naif,0.9,18900
+Beras Kualitas Super I,12,10,pembanding_naif,2027-02-05,18900,18900,19414,naif,0.9,18900
+Beras Kualitas Super I,12,11,pembanding_naif,2027-02-12,18900,18941,19414,naif,0.9,18900
+Beras Kualitas Super I,12,12,pembanding_naif,2027-02-19,18900,19053,19414,naif,0.9,18900
+Beras Kualitas Super II,4,1,pembanding_naif,2026-12-04,17150,17150,17278,naif,0.42,17150
+Beras Kualitas Super II,4,2,pembanding_naif,2026-12-11,17150,17150,17357,naif,0.42,17150
+Beras Kualitas Super II,4,3,pembanding_naif,2026-12-18,17150,17150,17410,naif,0.42,17150
+Beras Kualitas Super II,4,4,pembanding_naif,2026-12-25,17150,17150,17566,naif,0.42,17150
+Beras Kualitas Super II,8,1,dipakai,2026-12-04,17150,17150,17268,musiman52,0.57,17150
+Beras Kualitas Super II,8,2,dipakai,2026-12-11,17150,17150,17350,musiman52,0.57,17150
+Beras Kualitas Super II,8,3,dipakai,2026-12-18,17150,17150,17402,musiman52,0.57,17150
+Beras Kualitas Super II,8,4,dipakai,2026-12-25,17150,17150,17407,musiman52,0.57,17150
+Beras Kualitas Super II,8,5,dipakai,2027-01-01,17150,17150,17459,musiman52,0.57,17150
+Beras Kualitas Super II,8,6,dipakai,2027-01-08,17150,17150,17521,musiman52,0.57,17150
+Beras Kualitas Super II,8,7,dipakai,2027-01-15,17150,17150,17598,musiman52,0.57,17150
+Beras Kualitas Super II,8,8,dipakai,2027-01-22,17150,17150,17663,musiman52,0.57,17150
+Beras Kualitas Super II,8,1,pembanding_naif,2026-12-04,17150,17150,17278,naif,0.72,17150
+Beras Kualitas Super II,8,2,pembanding_naif,2026-12-11,17150,17150,17357,naif,0.72,17150
+Beras Kualitas Super II,8,3,pembanding_naif,2026-12-18,17150,17150,17410,naif,0.72,17150
+Beras Kualitas Super II,8,4,pembanding_naif,2026-12-25,17150,17150,17566,naif,0.72,17150
+Beras Kualitas Super II,8,5,pembanding_naif,2027-01-01,17150,17150,17568,naif,0.72,17150
+Beras Kualitas Super II,8,6,pembanding_naif,2027-01-08,17150,17150,17620,naif,0.72,17150
+Beras Kualitas Super II,8,7,pembanding_naif,2027-01-15,17150,17150,17748,naif,0.72,17150
+Beras Kualitas Super II,8,8,pembanding_naif,2027-01-22,17150,17150,17826,naif,0.72,17150
+Beras Kualitas Super II,12,1,dipakai,2026-12-04,17150,17150,17268,musiman52,0.78,17150
+Beras Kualitas Super II,12,2,dipakai,2026-12-11,17150,17150,17350,musiman52,0.78,17150
+Beras Kualitas Super II,12,3,dipakai,2026-12-18,17150,17150,17402,musiman52,0.78,17150
+Beras Kualitas Super II,12,4,dipakai,2026-12-25,17150,17150,17407,musiman52,0.78,17150
+Beras Kualitas Super II,12,5,dipakai,2027-01-01,17150,17150,17459,musiman52,0.78,17150
+Beras Kualitas Super II,12,6,dipakai,2027-01-08,17150,17150,17521,musiman52,0.78,17150
+Beras Kualitas Super II,12,7,dipakai,2027-01-15,17150,17150,17598,musiman52,0.78,17150
+Beras Kualitas Super II,12,8,dipakai,2027-01-22,17150,17150,17663,musiman52,0.78,17150
+Beras Kualitas Super II,12,9,dipakai,2027-01-29,17192,17192,17706,musiman52,0.78,17150
+Beras Kualitas Super II,12,10,dipakai,2027-02-05,17255,17255,17770,musiman52,0.78,17150
+Beras Kualitas Super II,12,11,dipakai,2027-02-12,17255,17255,17770,musiman52,0.78,17150
+Beras Kualitas Super II,12,12,dipakai,2027-02-19,17255,17255,17770,musiman52,0.78,17150
+Beras Kualitas Super II,12,1,pembanding_naif,2026-12-04,17150,17150,17278,naif,1.01,17150
+Beras Kualitas Super II,12,2,pembanding_naif,2026-12-11,17150,17150,17357,naif,1.01,17150
+Beras Kualitas Super II,12,3,pembanding_naif,2026-12-18,17150,17150,17410,naif,1.01,17150
+Beras Kualitas Super II,12,4,pembanding_naif,2026-12-25,17150,17150,17566,naif,1.01,17150
+Beras Kualitas Super II,12,5,pembanding_naif,2027-01-01,17150,17150,17568,naif,1.01,17150
+Beras Kualitas Super II,12,6,pembanding_naif,2027-01-08,17150,17150,17620,naif,1.01,17150
+Beras Kualitas Super II,12,7,pembanding_naif,2027-01-15,17150,17150,17748,naif,1.01,17150
+Beras Kualitas Super II,12,8,pembanding_naif,2027-01-22,17150,17150,17826,naif,1.01,17150
+Beras Kualitas Super II,12,9,pembanding_naif,2027-01-29,17150,17150,17826,naif,1.01,17150
+Beras Kualitas Super II,12,10,pembanding_naif,2027-02-05,17150,17150,17826,naif,1.01,17150
+Beras Kualitas Super II,12,11,pembanding_naif,2027-02-12,17150,17150,17826,naif,1.01,17150
+Beras Kualitas Super II,12,12,pembanding_naif,2027-02-19,17150,17150,17826,naif,1.01,17150
+Cabai Merah Besar,8,1,dipakai,2026-12-04,42496,36512,50736,musiman52,17.92,43050
+Cabai Merah Besar,8,2,dipakai,2026-12-11,41705,31772,49352,musiman52,17.92,43050
+Cabai Merah Besar,8,3,dipakai,2026-12-18,35493,26531,42511,musiman52,17.92,43050
+Cabai Merah Besar,8,4,dipakai,2026-12-25,29528,21735,36223,musiman52,17.92,43050
+Cabai Merah Besar,8,5,dipakai,2027-01-01,28538,20810,36805,musiman52,17.92,43050
+Cabai Merah Besar,8,6,dipakai,2027-01-08,22752,15784,30025,musiman52,17.92,43050
+Cabai Merah Besar,8,7,dipakai,2027-01-15,22900,15353,29049,musiman52,17.92,43050
+Cabai Merah Besar,8,8,dipakai,2027-01-22,22949,16108,27219,musiman52,17.92,43050
+Cabai Merah Besar,8,1,pembanding_naif,2026-12-04,43050,38771,50165,naif,20.17,43050
+Cabai Merah Besar,8,2,pembanding_naif,2026-12-11,43050,35922,53438,naif,20.17,43050
+Cabai Merah Besar,8,3,pembanding_naif,2026-12-18,43050,32794,54273,naif,20.17,43050
+Cabai Merah Besar,8,4,pembanding_naif,2026-12-25,43050,31814,59579,naif,20.17,43050
+Cabai Merah Besar,8,5,pembanding_naif,2027-01-01,43050,31896,62507,naif,20.17,43050
+Cabai Merah Besar,8,6,pembanding_naif,2027-01-08,43050,30014,60611,naif,20.17,43050
+Cabai Merah Besar,8,7,pembanding_naif,2027-01-15,43050,30214,66290,naif,20.17,43050
+Cabai Merah Besar,8,8,pembanding_naif,2027-01-22,43050,31162,65718,naif,20.17,43050
+Cabai Merah Besar,12,1,dipakai,2026-12-04,43050,35856,49859,naif,22.04,43050
+Cabai Merah Besar,12,2,dipakai,2026-12-11,43050,31337,52326,naif,22.04,43050
+Cabai Merah Besar,12,3,dipakai,2026-12-18,43050,28366,51284,naif,22.04,43050
+Cabai Merah Besar,12,4,dipakai,2026-12-25,43050,29191,55282,naif,22.04,43050
+Cabai Merah Besar,12,5,dipakai,2027-01-01,43050,30877,57566,naif,22.04,43050
+Cabai Merah Besar,12,6,dipakai,2027-01-08,43050,30014,61478,naif,22.04,43050
+Cabai Merah Besar,12,7,dipakai,2027-01-15,43050,30214,66290,naif,22.04,43050
+Cabai Merah Besar,12,8,dipakai,2027-01-22,43050,31162,67012,naif,22.04,43050
+Cabai Merah Besar,12,9,dipakai,2027-01-29,43050,31736,66928,naif,22.04,43050
+Cabai Merah Besar,12,10,dipakai,2027-02-05,43050,31441,66898,naif,22.04,43050
+Cabai Merah Besar,12,11,dipakai,2027-02-12,43050,30403,63351,naif,22.04,43050
+Cabai Merah Besar,12,12,dipakai,2027-02-19,43050,30304,63108,naif,22.04,43050
+Cabai Merah Keriting,8,1,dipakai,2026-12-04,55100,49921,67111,naif,25.28,55100
+Cabai Merah Keriting,8,2,dipakai,2026-12-11,55100,47867,75257,naif,25.28,55100
+Cabai Merah Keriting,8,3,dipakai,2026-12-18,55100,46107,80815,naif,25.28,55100
+Cabai Merah Keriting,8,4,dipakai,2026-12-25,55100,45548,82048,naif,25.28,55100
+Cabai Merah Keriting,8,5,dipakai,2027-01-01,55100,42893,83142,naif,25.28,55100
+Cabai Merah Keriting,8,6,dipakai,2027-01-08,55100,41021,87148,naif,25.28,55100
+Cabai Merah Keriting,8,7,dipakai,2027-01-15,55100,40191,98916,naif,25.28,55100
+Cabai Merah Keriting,8,8,dipakai,2027-01-22,55100,40263,103959,naif,25.28,55100
+Cabai Merah Keriting,12,1,dipakai,2026-12-04,57670,48165,69517,musiman52,25.54,55100
+Cabai Merah Keriting,12,2,dipakai,2026-12-11,69480,52666,89153,musiman52,25.54,55100
+Cabai Merah Keriting,12,3,dipakai,2026-12-18,49466,34031,72256,musiman52,25.54,55100
+Cabai Merah Keriting,12,4,dipakai,2026-12-25,37989,26695,61597,musiman52,25.54,55100
+Cabai Merah Keriting,12,5,dipakai,2027-01-01,36260,24051,61867,musiman52,25.54,55100
+Cabai Merah Keriting,12,6,dipakai,2027-01-08,33258,22824,61061,musiman52,25.54,55100
+Cabai Merah Keriting,12,7,dipakai,2027-01-15,28044,22077,49634,musiman52,25.54,55100
+Cabai Merah Keriting,12,8,dipakai,2027-01-22,27278,21865,44053,musiman52,25.54,55100
+Cabai Merah Keriting,12,9,dipakai,2027-01-29,29848,24483,50723,musiman52,25.54,55100
+Cabai Merah Keriting,12,10,dipakai,2027-02-05,33258,28728,56037,musiman52,25.54,55100
+Cabai Merah Keriting,12,11,dipakai,2027-02-12,37211,31486,55621,musiman52,25.54,55100
+Cabai Merah Keriting,12,12,dipakai,2027-02-19,43190,34096,59793,musiman52,25.54,55100
+Cabai Merah Keriting,12,1,pembanding_naif,2026-12-04,55100,47548,65324,naif,30.77,55100
+Cabai Merah Keriting,12,2,pembanding_naif,2026-12-11,55100,42932,69238,naif,30.77,55100
+Cabai Merah Keriting,12,3,pembanding_naif,2026-12-18,55100,42731,76983,naif,30.77,55100
+Cabai Merah Keriting,12,4,pembanding_naif,2026-12-25,55100,45519,81455,naif,30.77,55100
+Cabai Merah Keriting,12,5,pembanding_naif,2027-01-01,55100,42893,83142,naif,30.77,55100
+Cabai Merah Keriting,12,6,pembanding_naif,2027-01-08,55100,41021,87148,naif,30.77,55100
+Cabai Merah Keriting,12,7,pembanding_naif,2027-01-15,55100,40191,98916,naif,30.77,55100
+Cabai Merah Keriting,12,8,pembanding_naif,2027-01-22,55100,40263,103959,naif,30.77,55100
+Cabai Merah Keriting,12,9,pembanding_naif,2027-01-29,55100,40188,110629,naif,30.77,55100
+Cabai Merah Keriting,12,10,pembanding_naif,2027-02-05,55100,41510,103901,naif,30.77,55100
+Cabai Merah Keriting,12,11,pembanding_naif,2027-02-12,55100,40057,111200,naif,30.77,55100
+Cabai Merah Keriting,12,12,pembanding_naif,2027-02-19,55100,41127,109101,naif,30.77,55100
+Cabai Rawit Hijau,8,1,dipakai,2026-12-04,57300,55576,63737,naif,12.97,57300
+Cabai Rawit Hijau,8,2,dipakai,2026-12-11,57300,53434,65480,naif,12.97,57300
+Cabai Rawit Hijau,8,3,dipakai,2026-12-18,57300,51444,69083,naif,12.97,57300
+Cabai Rawit Hijau,8,4,dipakai,2026-12-25,57300,50161,70928,naif,12.97,57300
+Cabai Rawit Hijau,8,5,dipakai,2027-01-01,57300,50732,71901,naif,12.97,57300
+Cabai Rawit Hijau,8,6,dipakai,2027-01-08,57300,50989,72845,naif,12.97,57300
+Cabai Rawit Hijau,8,7,dipakai,2027-01-15,57300,48733,76822,naif,12.97,57300
+Cabai Rawit Hijau,8,8,dipakai,2027-01-22,57300,49203,78962,naif,12.97,57300
+Cabai Rawit Hijau,12,1,dipakai,2026-12-04,57300,53934,64338,naif,16.96,57300
+Cabai Rawit Hijau,12,2,dipakai,2026-12-11,57300,46190,66186,naif,16.96,57300
+Cabai Rawit Hijau,12,3,dipakai,2026-12-18,57300,45197,69083,naif,16.96,57300
+Cabai Rawit Hijau,12,4,dipakai,2026-12-25,57300,45715,70928,naif,16.96,57300
+Cabai Rawit Hijau,12,5,dipakai,2027-01-01,57300,46646,71901,naif,16.96,57300
+Cabai Rawit Hijau,12,6,dipakai,2027-01-08,57300,47270,72845,naif,16.96,57300
+Cabai Rawit Hijau,12,7,dipakai,2027-01-15,57300,45419,76822,naif,16.96,57300
+Cabai Rawit Hijau,12,8,dipakai,2027-01-22,57300,47672,78962,naif,16.96,57300
+Cabai Rawit Hijau,12,9,dipakai,2027-01-29,57300,45877,81588,naif,16.96,57300
+Cabai Rawit Hijau,12,10,dipakai,2027-02-05,57300,46946,83762,naif,16.96,57300
+Cabai Rawit Hijau,12,11,dipakai,2027-02-12,57300,48557,85281,naif,16.96,57300
+Cabai Rawit Hijau,12,12,dipakai,2027-02-19,57300,49379,83564,naif,16.96,57300
+Cabai Rawit Merah,8,1,dipakai,2026-12-04,60800,51833,69521,naif,25.0,60800
+Cabai Rawit Merah,8,2,dipakai,2026-12-11,60800,46967,79505,naif,25.0,60800
+Cabai Rawit Merah,8,3,dipakai,2026-12-18,60800,45049,85208,naif,25.0,60800
+Cabai Rawit Merah,8,4,dipakai,2026-12-25,60800,43964,86607,naif,25.0,60800
+Cabai Rawit Merah,8,5,dipakai,2027-01-01,60800,38813,91766,naif,25.0,60800
+Cabai Rawit Merah,8,6,dipakai,2027-01-08,60800,36522,96708,naif,25.0,60800
+Cabai Rawit Merah,8,7,dipakai,2027-01-15,60800,34581,101021,naif,25.0,60800
+Cabai Rawit Merah,8,8,dipakai,2027-01-22,60800,35038,104799,naif,25.0,60800
+Cabai Rawit Merah,12,1,dipakai,2026-12-04,60800,51547,69521,naif,32.12,60800
+Cabai Rawit Merah,12,2,dipakai,2026-12-11,60800,46508,79505,naif,32.12,60800
+Cabai Rawit Merah,12,3,dipakai,2026-12-18,60800,40856,85208,naif,32.12,60800
+Cabai Rawit Merah,12,4,dipakai,2026-12-25,60800,36642,86607,naif,32.12,60800
+Cabai Rawit Merah,12,5,dipakai,2027-01-01,60800,34355,91766,naif,32.12,60800
+Cabai Rawit Merah,12,6,dipakai,2027-01-08,60800,33810,96708,naif,32.12,60800
+Cabai Rawit Merah,12,7,dipakai,2027-01-15,60800,33315,101021,naif,32.12,60800
+Cabai Rawit Merah,12,8,dipakai,2027-01-22,60800,35038,104799,naif,32.12,60800
+Cabai Rawit Merah,12,9,dipakai,2027-01-29,60800,36058,101804,naif,32.12,60800
+Cabai Rawit Merah,12,10,dipakai,2027-02-05,60800,37762,103864,naif,32.12,60800
+Cabai Rawit Merah,12,11,dipakai,2027-02-12,60800,36603,104857,naif,32.12,60800
+Cabai Rawit Merah,12,12,dipakai,2027-02-19,60800,35789,110288,naif,32.12,60800
+Daging Ayam Ras Segar,8,1,dipakai,2026-12-04,32400,31205,33942,naif,7.11,32400
+Daging Ayam Ras Segar,8,2,dipakai,2026-12-11,32400,31006,34769,naif,7.11,32400
+Daging Ayam Ras Segar,8,3,dipakai,2026-12-18,32400,30667,35580,naif,7.11,32400
+Daging Ayam Ras Segar,8,4,dipakai,2026-12-25,32400,30035,36360,naif,7.11,32400
+Daging Ayam Ras Segar,8,5,dipakai,2027-01-01,32400,28830,36592,naif,7.11,32400
+Daging Ayam Ras Segar,8,6,dipakai,2027-01-08,32400,28798,36592,naif,7.11,32400
+Daging Ayam Ras Segar,8,7,dipakai,2027-01-15,32400,28739,37864,naif,7.11,32400
+Daging Ayam Ras Segar,8,8,dipakai,2027-01-22,32400,28211,38684,naif,7.11,32400
+Daging Ayam Ras Segar,12,1,dipakai,2026-12-04,32400,30302,34296,naif,9.51,32400
+Daging Ayam Ras Segar,12,2,dipakai,2026-12-11,32400,29771,35176,naif,9.51,32400
+Daging Ayam Ras Segar,12,3,dipakai,2026-12-18,32400,29505,35580,naif,9.51,32400
+Daging Ayam Ras Segar,12,4,dipakai,2026-12-25,32400,28881,36360,naif,9.51,32400
+Daging Ayam Ras Segar,12,5,dipakai,2027-01-01,32400,28084,36592,naif,9.51,32400
+Daging Ayam Ras Segar,12,6,dipakai,2027-01-08,32400,28325,36592,naif,9.51,32400
+Daging Ayam Ras Segar,12,7,dipakai,2027-01-15,32400,28742,37864,naif,9.51,32400
+Daging Ayam Ras Segar,12,8,dipakai,2027-01-22,32400,27981,38684,naif,9.51,32400
+Daging Ayam Ras Segar,12,9,dipakai,2027-01-29,32400,27629,39438,naif,9.51,32400
+Daging Ayam Ras Segar,12,10,dipakai,2027-02-05,32400,27487,39693,naif,9.51,32400
+Daging Ayam Ras Segar,12,11,dipakai,2027-02-12,32400,27270,39570,naif,9.51,32400
+Daging Ayam Ras Segar,12,12,dipakai,2027-02-19,32400,26773,39693,naif,9.51,32400
+Daging Sapi Kualitas 1,8,1,dipakai,2026-12-04,162000,162000,164078,naif,1.49,162000
+Daging Sapi Kualitas 1,8,2,dipakai,2026-12-11,162000,161868,166931,naif,1.49,162000
+Daging Sapi Kualitas 1,8,3,dipakai,2026-12-18,162000,162000,167445,naif,1.49,162000
+Daging Sapi Kualitas 1,8,4,dipakai,2026-12-25,162000,162000,169069,naif,1.49,162000
+Daging Sapi Kualitas 1,8,5,dipakai,2027-01-01,162000,162000,170832,naif,1.49,162000
+Daging Sapi Kualitas 1,8,6,dipakai,2027-01-08,162000,162000,170971,naif,1.49,162000
+Daging Sapi Kualitas 1,8,7,dipakai,2027-01-15,162000,162000,170971,naif,1.49,162000
+Daging Sapi Kualitas 1,8,8,dipakai,2027-01-22,162000,162000,172965,naif,1.49,162000
+Daging Sapi Kualitas 1,12,1,dipakai,2026-12-04,162000,161868,166426,naif,2.82,162000
+Daging Sapi Kualitas 1,12,2,dipakai,2026-12-11,162000,160650,167309,naif,2.82,162000
+Daging Sapi Kualitas 1,12,3,dipakai,2026-12-18,162000,160650,169069,naif,2.82,162000
+Daging Sapi Kualitas 1,12,4,dipakai,2026-12-25,162000,160650,170693,naif,2.82,162000
+Daging Sapi Kualitas 1,12,5,dipakai,2027-01-01,162000,160650,170971,naif,2.82,162000
+Daging Sapi Kualitas 1,12,6,dipakai,2027-01-08,162000,160650,171631,naif,2.82,162000
+Daging Sapi Kualitas 1,12,7,dipakai,2027-01-15,162000,160650,172271,naif,2.82,162000
+Daging Sapi Kualitas 1,12,8,dipakai,2027-01-22,162000,160650,174266,naif,2.82,162000
+Daging Sapi Kualitas 1,12,9,dipakai,2027-01-29,162000,161325,174960,naif,2.82,162000
+Daging Sapi Kualitas 1,12,10,dipakai,2027-02-05,162000,162000,174960,naif,2.82,162000
+Daging Sapi Kualitas 1,12,11,dipakai,2027-02-12,162000,162000,174960,naif,2.82,162000
+Daging Sapi Kualitas 1,12,12,dipakai,2027-02-19,162000,162000,174960,naif,2.82,162000
+Daging Sapi Kualitas 2,8,1,dipakai,2026-12-04,154500,154500,156715,naif,1.76,154500
+Daging Sapi Kualitas 2,8,2,dipakai,2026-12-11,154500,154500,159742,naif,1.76,154500
+Daging Sapi Kualitas 2,8,3,dipakai,2026-12-18,154500,154500,160296,naif,1.76,154500
+Daging Sapi Kualitas 2,8,4,dipakai,2026-12-25,154500,154500,162876,naif,1.76,154500
+Daging Sapi Kualitas 2,8,5,dipakai,2027-01-01,154500,154500,164622,naif,1.76,154500
+Daging Sapi Kualitas 2,8,6,dipakai,2027-01-08,154500,154500,164907,naif,1.76,154500
+Daging Sapi Kualitas 2,8,7,dipakai,2027-01-15,154500,154500,165750,naif,1.76,154500
+Daging Sapi Kualitas 2,8,8,dipakai,2027-01-22,154500,154500,168405,naif,1.76,154500
+Daging Sapi Kualitas 2,12,1,dipakai,2026-12-04,154500,154500,158931,naif,3.29,154500
+Daging Sapi Kualitas 2,12,2,dipakai,2026-12-11,154500,154500,160296,naif,3.29,154500
+Daging Sapi Kualitas 2,12,3,dipakai,2026-12-18,154500,154500,162598,naif,3.29,154500
+Daging Sapi Kualitas 2,12,4,dipakai,2026-12-25,154500,154500,164622,naif,3.29,154500
+Daging Sapi Kualitas 2,12,5,dipakai,2027-01-01,154500,154500,164711,naif,3.29,154500
+Daging Sapi Kualitas 2,12,6,dipakai,2027-01-08,154500,154500,164996,naif,3.29,154500
+Daging Sapi Kualitas 2,12,7,dipakai,2027-01-15,154500,154500,165750,naif,3.29,154500
+Daging Sapi Kualitas 2,12,8,dipakai,2027-01-22,154500,154500,168405,naif,3.29,154500
+Daging Sapi Kualitas 2,12,9,dipakai,2027-01-29,154500,154500,170502,naif,3.29,154500
+Daging Sapi Kualitas 2,12,10,dipakai,2027-02-05,154500,154500,170502,naif,3.29,154500
+Daging Sapi Kualitas 2,12,11,dipakai,2027-02-12,154500,154500,170502,naif,3.29,154500
+Daging Sapi Kualitas 2,12,12,dipakai,2027-02-19,154500,154500,170502,naif,3.29,154500
+Gula Pasir Kualitas Premium,8,1,dipakai,2026-12-04,19500,19375,19561,naif,0.7,19500
+Gula Pasir Kualitas Premium,8,2,dipakai,2026-12-11,19500,19326,19677,naif,0.7,19500
+Gula Pasir Kualitas Premium,8,3,dipakai,2026-12-18,19500,19252,19677,naif,0.7,19500
+Gula Pasir Kualitas Premium,8,4,dipakai,2026-12-25,19500,19104,19687,naif,0.7,19500
+Gula Pasir Kualitas Premium,8,5,dipakai,2027-01-01,19500,19104,19687,naif,0.7,19500
+Gula Pasir Kualitas Premium,8,6,dipakai,2027-01-08,19500,19128,19662,naif,0.7,19500
+Gula Pasir Kualitas Premium,8,7,dipakai,2027-01-15,19500,19217,19652,naif,0.7,19500
+Gula Pasir Kualitas Premium,8,8,dipakai,2027-01-22,19500,19252,19662,naif,0.7,19500
+Gula Pasir Kualitas Premium,12,1,dipakai,2026-12-04,19500,19375,19677,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,2,dipakai,2026-12-11,19500,19326,19752,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,3,dipakai,2026-12-18,19500,19252,19752,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,4,dipakai,2026-12-25,19500,19104,19752,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,5,dipakai,2027-01-01,19500,19006,19733,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,6,dipakai,2027-01-08,19500,19006,19693,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,7,dipakai,2027-01-15,19500,19105,19662,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,8,dipakai,2027-01-22,19500,19227,19693,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,9,dipakai,2027-01-29,19500,19197,19713,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,10,dipakai,2027-02-05,19500,19222,19753,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,11,dipakai,2027-02-12,19500,19178,19764,naif,0.95,19500
+Gula Pasir Kualitas Premium,12,12,dipakai,2027-02-19,19500,19125,19764,naif,0.95,19500
+Gula Pasir Lokal,8,1,dipakai,2026-12-04,19000,18754,19188,naif,1.87,19000
+Gula Pasir Lokal,8,2,dipakai,2026-12-11,19000,18532,19407,naif,1.87,19000
+Gula Pasir Lokal,8,3,dipakai,2026-12-18,19000,18346,19703,naif,1.87,19000
+Gula Pasir Lokal,8,4,dipakai,2026-12-25,19000,18346,19877,naif,1.87,19000
+Gula Pasir Lokal,8,5,dipakai,2027-01-01,19000,18346,19934,naif,1.87,19000
+Gula Pasir Lokal,8,6,dipakai,2027-01-08,19000,18346,19977,naif,1.87,19000
+Gula Pasir Lokal,8,7,dipakai,2027-01-15,19000,18476,19977,naif,1.87,19000
+Gula Pasir Lokal,8,8,dipakai,2027-01-22,19000,18602,19977,naif,1.87,19000
+Gula Pasir Lokal,12,1,dipakai,2026-12-04,19000,18691,19270,naif,2.82,19000
+Gula Pasir Lokal,12,2,dipakai,2026-12-11,19000,18501,19629,naif,2.82,19000
+Gula Pasir Lokal,12,3,dipakai,2026-12-18,19000,18239,19877,naif,2.82,19000
+Gula Pasir Lokal,12,4,dipakai,2026-12-25,19000,18086,19877,naif,2.82,19000
+Gula Pasir Lokal,12,5,dipakai,2027-01-01,19000,17954,19934,naif,2.82,19000
+Gula Pasir Lokal,12,6,dipakai,2027-01-08,19000,17882,19977,naif,2.82,19000
+Gula Pasir Lokal,12,7,dipakai,2027-01-15,19000,17790,19977,naif,2.82,19000
+Gula Pasir Lokal,12,8,dipakai,2027-01-22,19000,17790,19977,naif,2.82,19000
+Gula Pasir Lokal,12,9,dipakai,2027-01-29,19000,17918,20031,naif,2.82,19000
+Gula Pasir Lokal,12,10,dipakai,2027-02-05,19000,17856,20110,naif,2.82,19000
+Gula Pasir Lokal,12,11,dipakai,2027-02-12,19000,17980,20213,naif,2.82,19000
+Gula Pasir Lokal,12,12,dipakai,2027-02-19,19000,17970,20249,naif,2.82,19000
+Minyak Goreng Curah,8,1,dipakai,2026-12-04,21000,20811,21076,naif,1.37,21000
+Minyak Goreng Curah,8,2,dipakai,2026-12-11,21000,20701,21141,naif,1.37,21000
+Minyak Goreng Curah,8,3,dipakai,2026-12-18,21000,20515,21177,naif,1.37,21000
+Minyak Goreng Curah,8,4,dipakai,2026-12-25,21000,20407,21279,naif,1.37,21000
+Minyak Goreng Curah,8,5,dipakai,2027-01-01,21000,20294,21304,naif,1.37,21000
+Minyak Goreng Curah,8,6,dipakai,2027-01-08,21000,20204,21304,naif,1.37,21000
+Minyak Goreng Curah,8,7,dipakai,2027-01-15,21000,20125,21304,naif,1.37,21000
+Minyak Goreng Curah,8,8,dipakai,2027-01-22,21000,19973,21304,naif,1.37,21000
+Minyak Goreng Curah,12,1,dipakai,2026-12-04,21000,20785,21141,naif,1.91,21000
+Minyak Goreng Curah,12,2,dipakai,2026-12-11,21000,20701,21217,naif,1.91,21000
+Minyak Goreng Curah,12,3,dipakai,2026-12-18,21000,20515,21279,naif,1.91,21000
+Minyak Goreng Curah,12,4,dipakai,2026-12-25,21000,20407,21311,naif,1.91,21000
+Minyak Goreng Curah,12,5,dipakai,2027-01-01,21000,20294,21356,naif,1.91,21000
+Minyak Goreng Curah,12,6,dipakai,2027-01-08,21000,20204,21356,naif,1.91,21000
+Minyak Goreng Curah,12,7,dipakai,2027-01-15,21000,20125,21356,naif,1.91,21000
+Minyak Goreng Curah,12,8,dipakai,2027-01-22,21000,19973,21322,naif,1.91,21000
+Minyak Goreng Curah,12,9,dipakai,2027-01-29,21000,19919,21304,naif,1.91,21000
+Minyak Goreng Curah,12,10,dipakai,2027-02-05,21000,19829,21304,naif,1.91,21000
+Minyak Goreng Curah,12,11,dipakai,2027-02-12,21000,19721,21304,naif,1.91,21000
+Minyak Goreng Curah,12,12,dipakai,2027-02-19,21000,19668,21304,naif,1.91,21000
+Minyak Goreng Kemasan Bermerk 1,8,1,dipakai,2026-12-04,24000,23950,24112,naif,0.47,24000
+Minyak Goreng Kemasan Bermerk 1,8,2,dipakai,2026-12-11,24000,23920,24250,naif,0.47,24000
+Minyak Goreng Kemasan Bermerk 1,8,3,dipakai,2026-12-18,24000,23920,24267,naif,0.47,24000
+Minyak Goreng Kemasan Bermerk 1,8,4,dipakai,2026-12-25,24000,23920,24277,naif,0.47,24000
+Minyak Goreng Kemasan Bermerk 1,8,5,dipakai,2027-01-01,24000,23900,24277,naif,0.47,24000
+Minyak Goreng Kemasan Bermerk 1,8,6,dipakai,2027-01-08,24000,23900,24287,naif,0.47,24000
+Minyak Goreng Kemasan Bermerk 1,8,7,dipakai,2027-01-15,24000,23900,24287,naif,0.47,24000
+Minyak Goreng Kemasan Bermerk 1,8,8,dipakai,2027-01-22,24000,23900,24202,naif,0.47,24000
+Minyak Goreng Kemasan Bermerk 1,12,1,dipakai,2026-12-04,24000,23945,24279,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,2,dipakai,2026-12-11,24000,23826,24418,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,3,dipakai,2026-12-18,24000,23905,24405,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,4,dipakai,2026-12-25,24000,23920,24324,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,5,dipakai,2027-01-01,24000,23900,24467,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,6,dipakai,2027-01-08,24000,23900,24537,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,7,dipakai,2027-01-15,24000,23900,24581,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,8,dipakai,2027-01-22,24000,23900,24682,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,9,dipakai,2027-01-29,24000,23900,24664,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,10,dipakai,2027-02-05,24000,23900,24560,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,11,dipakai,2027-02-12,24000,23900,24640,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 1,12,12,dipakai,2027-02-19,24000,23900,24614,naif,0.89,24000
+Minyak Goreng Kemasan Bermerk 2,8,1,dipakai,2026-12-04,23500,23500,23653,naif,0.57,23500
+Minyak Goreng Kemasan Bermerk 2,8,2,dipakai,2026-12-11,23500,23500,23732,naif,0.57,23500
+Minyak Goreng Kemasan Bermerk 2,8,3,dipakai,2026-12-18,23500,23500,23833,naif,0.57,23500
+Minyak Goreng Kemasan Bermerk 2,8,4,dipakai,2026-12-25,23500,23500,23959,naif,0.57,23500
+Minyak Goreng Kemasan Bermerk 2,8,5,dipakai,2027-01-01,23500,23500,24011,naif,0.57,23500
+Minyak Goreng Kemasan Bermerk 2,8,6,dipakai,2027-01-08,23500,23500,24011,naif,0.57,23500
+Minyak Goreng Kemasan Bermerk 2,8,7,dipakai,2027-01-15,23500,23500,24011,naif,0.57,23500
+Minyak Goreng Kemasan Bermerk 2,8,8,dipakai,2027-01-22,23500,23500,24011,naif,0.57,23500
+Minyak Goreng Kemasan Bermerk 2,12,1,dipakai,2026-12-04,23500,23500,23922,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,2,dipakai,2026-12-11,23500,23500,24185,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,3,dipakai,2026-12-18,23500,23500,24211,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,4,dipakai,2026-12-25,23500,23500,24211,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,5,dipakai,2027-01-01,23500,23500,24324,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,6,dipakai,2027-01-08,23500,23500,24351,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,7,dipakai,2027-01-15,23500,23500,24351,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,8,dipakai,2027-01-22,23500,23500,24351,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,9,dipakai,2027-01-29,23500,23500,24351,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,10,dipakai,2027-02-05,23500,23500,24456,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,11,dipakai,2027-02-12,23500,23500,24459,naif,1.52,23500
+Minyak Goreng Kemasan Bermerk 2,12,12,dipakai,2027-02-19,23500,23500,24351,naif,1.52,23500
+Telur Ayam Ras Segar,8,1,dipakai,2026-12-04,24990,23829,26123,naif,4.69,24990
+Telur Ayam Ras Segar,8,2,dipakai,2026-12-11,24990,23362,26407,naif,4.69,24990
+Telur Ayam Ras Segar,8,3,dipakai,2026-12-18,24990,22814,26638,naif,4.69,24990
+Telur Ayam Ras Segar,8,4,dipakai,2026-12-25,24990,22677,26649,naif,4.69,24990
+Telur Ayam Ras Segar,8,5,dipakai,2027-01-01,24990,22425,26765,naif,4.69,24990
+Telur Ayam Ras Segar,8,6,dipakai,2027-01-08,24990,22769,26252,naif,4.69,24990
+Telur Ayam Ras Segar,8,7,dipakai,2027-01-15,24990,22861,26095,naif,4.69,24990
+Telur Ayam Ras Segar,8,8,dipakai,2027-01-22,24990,22975,26009,naif,4.69,24990
+Telur Ayam Ras Segar,12,1,dipakai,2026-12-04,24990,23816,26187,naif,5.65,24990
+Telur Ayam Ras Segar,12,2,dipakai,2026-12-11,24990,23241,26407,naif,5.65,24990
+Telur Ayam Ras Segar,12,3,dipakai,2026-12-18,24990,22814,26638,naif,5.65,24990
+Telur Ayam Ras Segar,12,4,dipakai,2026-12-25,24990,22431,26649,naif,5.65,24990
+Telur Ayam Ras Segar,12,5,dipakai,2027-01-01,24990,22055,26765,naif,5.65,24990
+Telur Ayam Ras Segar,12,6,dipakai,2027-01-08,24990,21801,26252,naif,5.65,24990
+Telur Ayam Ras Segar,12,7,dipakai,2027-01-15,24990,22243,26095,naif,5.65,24990
+Telur Ayam Ras Segar,12,8,dipakai,2027-01-22,24990,22345,26009,naif,5.65,24990
+Telur Ayam Ras Segar,12,9,dipakai,2027-01-29,24990,22202,26452,naif,5.65,24990
+Telur Ayam Ras Segar,12,10,dipakai,2027-02-05,24990,21989,26201,naif,5.65,24990
+Telur Ayam Ras Segar,12,11,dipakai,2027-02-12,24990,21714,25811,naif,5.65,24990
+Telur Ayam Ras Segar,12,12,dipakai,2027-02-19,24990,21455,26085,naif,5.65,24990

@@ -1,0 +1,22 @@
+komoditas,rata_menjelang_lebaran_persen,tahun_naik,jumlah_tahun,p_nilai_uji_tanda,median_periode_biasa_persen,p75_periode_biasa_persen,p90_periode_biasa_persen,persen_periode_biasa_naik,persentil_lebaran_di_periode_biasa,jumlah_tanggal_pembanding
+Bawang Merah Ukuran Sedang,12.3,5,8,0.4623,2.0,15.6,28.2,54.4,71.3,1922
+Daging Ayam Ras Segar,6.6,8,8,0.002,-0.6,3.6,8.4,46.0,85.2,1922
+Daging Sapi Kualitas 2,1.7,7,8,0.0,0.0,0.0,0.0,3.6,98.1,1922
+Minyak Goreng Curah,1.6,6,8,0.1767,0.1,3.0,8.3,52.3,63.6,1922
+Daging Sapi Kualitas 1,1.6,7,8,0.0,0.0,0.0,0.0,5.1,98.2,1922
+Cabai Merah Besar,1.2,5,8,0.4502,2.0,19.8,47.8,53.9,48.2,1922
+Gula Pasir Kualitas Premium,1.1,3,8,0.3028,0.0,0.0,2.1,24.2,84.7,1922
+Minyak Goreng Kemasan Bermerk 1,0.2,3,8,0.6977,0.0,1.2,3.4,40.6,61.4,1922
+Beras Kualitas Super I,-0.0,3,8,0.5077,0.0,0.4,1.7,32.4,14.0,1922
+Minyak Goreng Kemasan Bermerk 2,-0.0,4,8,0.2928,0.0,0.9,3.6,35.0,25.4,1922
+Beras Kualitas Bawah I,-0.1,3,8,0.5296,0.0,0.6,2.6,33.2,13.5,1922
+Beras Kualitas Super II,-0.2,3,8,0.3957,0.0,0.2,2.0,27.9,14.4,1922
+Beras Kualitas Medium II,-0.2,2,8,0.7283,0.0,0.3,2.5,29.2,13.2,1922
+Beras Kualitas Medium I,-0.3,3,8,0.4488,0.0,0.4,1.8,30.0,11.7,1922
+Beras Kualitas Bawah II,-1.1,3,8,0.5258,0.0,0.7,3.6,33.1,10.4,1922
+Gula Pasir Lokal,-1.8,1,8,0.9936,0.0,1.2,4.3,46.8,13.6,1922
+Cabai Merah Keriting,-2.1,3,8,0.8629,0.5,20.8,52.4,50.6,45.6,1922
+Bawang Putih Ukuran Sedang,-4.4,3,8,0.8318,0.0,7.3,18.6,48.3,23.6,1922
+Telur Ayam Ras Segar,-5.6,1,8,0.9891,-1.3,5.0,12.2,43.2,24.7,1922
+Cabai Rawit Hijau,-9.3,4,8,0.5821,-1.2,17.8,44.4,47.6,31.7,1922
+Cabai Rawit Merah,-13.5,2,8,0.9759,3.7,34.6,70.3,52.9,35.7,1922
