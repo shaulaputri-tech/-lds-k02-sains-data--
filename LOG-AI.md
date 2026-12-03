@@ -118,3 +118,11 @@ karena sempat tertimpa saat `LOG-AI.md` diperbarui; isinya tidak diubah selain p
 - **Perintah:** Mengerjakan sisa tugas yang belum selesai: revisi 4 pertanyaan, perapian `AGENTS.md`/`README.md`, analisis 4 jenis, dan uji skill dataviz. Draf revisi pertanyaan dan analisis sebelumnya sudah dikirim ke Galih dan Kaila (komentar Issue #2 dan #6); karena belum ada perubahan dari mereka, Shaula yang meng-commit, dan mereka tetap bisa meninjau.
 - **Hasil:** `01-riset/keputusan-dan-pertanyaan.md` v2 (hasil uji AI dari Galih dipertahankan); struktur folder di `AGENTS.md` dan `README.md`; `scripts/analisis_harga_pangan.py` + `hasil_analisis/` (9 CSV + laporan); `scripts/uji_skill_dataviz.py` + hasil uji di `SKILL-TERPASANG.md`.
 - **Yang dicek:** Oleh AI: tanggal Idul Fitri 2018–2025 dicocokkan dengan pengumuman sidang isbat pemerintah (Setkab/Kemenag); model prediksi musiman satu tahun ditolak karena sempat memberi perkiraan cabai turun 31%, bertentangan dengan pola 8 tahun, sehingga dipakai aturan "naif kecuali model lain ≥10% lebih akurat"; hasil analisis identik saat script dijalankan ulang dari root repo; hasil uji dataviz ditulis apa adanya (skill menaikkan kontras, tetapi jarak warna palet bawaan Plotly lebih besar). ⚠ _(Shaula: tambahkan apa yang kamu cek sendiri)_
+
+### Entri 7: Cek kondisi repo, dashboard live, dan penutupan Issue #7
+
+- **Tanggal:** 2026-12-03
+- **Nama:** Shaula
+- **Perintah:** Melanjutkan proyek dari dokumen serah-terima: cek commit, Issue #2–#8, Contributors, dan status dashboard; lalu cantumkan link dashboard di README, tutup Issue #7, dan isi biaya langganan di `HARNESS.md`.
+- **Hasil:** Tidak ada commit atau komentar baru dari anggota lain sejak 27 Nov 2026. Dashboard https://belanja-hemat-semarang.streamlit.app (app di akun Streamlit Galih) berjalan normal setelah dibangunkan dari mode tidur. Link dicantumkan di `README.md` (`1765fc5`); Issue #7 ditutup dengan komentar; biaya di `HARNESS.md` diisi "Paket Claude Pro" sesuai keterangan Shaula.
+- **Yang dicek:** Oleh AI: kelima tab dashboard dibuka di browser, tidak ada pesan error, grafik tampil, data sampai 27 Nov 2026; status Issue #7 "closed (completed)" dicek lewat GitHub; commit memakai akun shaulaputri-tech tanpa baris co-author. ⚠ _(Shaula: tambahkan apa yang kamu cek sendiri)_

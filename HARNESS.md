@@ -5,7 +5,7 @@
 ## Harness Shaula Putri
 
 Harness       : Claude Code (aplikasi desktop Claude, tab Code), dipasang di laptop Shaula (macOS)
-Biaya         : ⚠ _(Shaula: isi paket langganan Claude yang dipakai; dicek tanggal ...)_
+Biaya         : Paket Claude Pro (dicek 3 Desember 2026)
 Agent Skills  : Didukung. Skill pribadi di `~/.claude/skills/`, skill proyek di `.claude/skills/` dalam repo.
                 Skill yang dipakai dicatat di `SKILL-TERPASANG.md`.
 File instruksi: Claude Code otomatis membaca `CLAUDE.md`; `AGENTS.md` repo ini dibaca bila diminta dalam perintah.
