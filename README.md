@@ -20,7 +20,7 @@ Repo Kelompok 2 — Lab Sains Data, Program Studi Bisnis Digital FEB UNDIP.
 | Pekerjaan | Penanggung jawab | Status | Tautan |
 |---|---|---|---|
 | Sistem Analisis & Rekomendasi Belanja Hemat Bergizi Semarang (Harga Pangan PIHPS 2018–2026) | Kelompok 2 | Tahap TK1 (riset & dokumentasi) | [`01-riset/`](01-riset/) |
-| Dashboard "Belanja Hemat Bergizi Semarang" (Issue #7) | Shaula | Selesai & live (5 tab: Harga Terbaru, Tren & Pola, Prediksi, Rekomendasi Belanja, Data & Metodologi; hanya data ringkasan) | [belanja-hemat-semarang.streamlit.app](https://belanja-hemat-semarang.streamlit.app) · [`dashboard/`](dashboard/) |
+| Dashboard "Belanja Hemat Bergizi Semarang" (Issue #7) | Shaula | Selesai & live — versi 2: 6 halaman (Ringkasan + peta 16 kecamatan, Apa yang terjadi?, Mengapa?, Ke depan, Rencana Belanja, Data & Metodologi); prediksi 4/8/12 minggu, saran beli dengan daya simpan, perencana anggaran; hanya data ringkasan & hasil agregat | [belanja-hemat-semarang.streamlit.app](https://belanja-hemat-semarang.streamlit.app) · [`dashboard/`](dashboard/) |
 
 Catatan kerja AI terdokumentasi di [LOG-AI.md](LOG-AI.md).
 
