@@ -22,8 +22,10 @@ Cara     : (1) `scripts/ambil_data_pihps.py` meminta tabel harga harian Kota Sem
 Uji      : AI mengunduh 9 berkas tahunan (31 baris × 237–262 tanggal; 72.075 sel, 95,1% terisi).
 Dicek    : 12 harga dari pengambilan uji cocok 12/12 dengan berkas akhir; 7 angka pada tangkapan layar halaman PIHPS
            (`00-admin/bukti/pihps-halaman.png`) cocok 7/7 dengan data unduhan.
-           ⚠ _(Shaula: tambahkan apa yang kamu cek sendiri)_
-Bukti    : `00-admin/bukti/pihps-halaman.png` ⚠ _(Shaula: tambahkan tangkapan layar milikmu sendiri bila ada)_
+           Shaula (9 Des 2026) membuka sendiri halaman PIHPS dengan filter Jawa Tengah dan Kota Semarang tercentang,
+           laporan harian 1–9 Des 2026, dan melihat tabel harga per kategori dengan susunan yang sama seperti data
+           unduhan. Angka Desember di luar periode data (s.d. 27 Nov 2026), jadi tidak dicocokkan angka per angka.
+Bukti    : `00-admin/bukti/pihps-halaman.png`; `00-admin/bukti/pihps-cek-shaula-2026-12-09.png` (tangkapan layar Shaula)
 
 Catatan: harness yang sama dipakai untuk topik awal (dashboard gizi ibu hamil, lihat `LOG-AI.md` entri Shaula 1).
 
