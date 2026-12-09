@@ -15,7 +15,7 @@ Sumber: PIHPS Nasional, Bank Indonesia. Pasar tradisional, Kota Semarang, Provin
 
 ## Catatan penting
 
-1. Harga kosong berasal dari tanda "-" di data asli dan **tidak diisi** dengan perkiraan. Banyak tanggal kosong bertepatan dengan hari libur, tetapi belum dicocokkan dengan kalender libur resmi. Berkas sampel ini hanya berisi baris yang ada harganya; harga kosong hanya ada di data lengkap.
+1. Harga kosong berasal dari tanda "-" di data asli dan **tidak diisi** dengan perkiraan. 106 dari 113 tanggal yang kosong seluruhnya cocok dengan kalender libur resmi (`data/referensi/kalender_libur_2018_2026.csv`). Berkas sampel ini hanya berisi baris yang ada harganya; harga kosong hanya ada di data lengkap.
 2. Baris level 1 PIHPS (rata-rata per kategori) tidak dimasukkan agar tidak terjadi hitung ganda. Kolom `kategori` diambil dari baris level 1 tersebut.
 3. Angka dengan pemisah ribuan koma (mis. "16,100") sudah diubah menjadi bilangan bulat (16100).
 4. Nama komoditas sudah dirapikan (spasi berlebih dihapus).
