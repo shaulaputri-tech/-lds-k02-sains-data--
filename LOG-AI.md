@@ -8,7 +8,7 @@ Alat AI: Claude (Anthropic), lewat claude.ai. Entri 1–4 bertanggal 27 November
 - **Nama:** Kaila
 - **Perintah:** Mengunggah tangkapan layar tiga issue GitHub (pengambilan data, #5 pembersihan data, #8 berkas pribadi) dan meminta langkah pengerjaan dari awal.
 - **Hasil:** Pemetaan tugas, aturan bersama, dan urutan langkah pengerjaan.
-- **Yang dicek:** Isi pemetaan saya cocokkan dengan teks issue di GitHub. AI sempat mengira issue pengambilan data dipegang orang lain; saya koreksi karena data itu saya sendiri yang mengambil.
+- **Yang dicek:** Isi pemetaan saya cocokkan dengan teks issue di GitHub. AI sempat salah memetakan pembagian tugas; saya koreksi: data PIHPS diambil Shaula (Issue #4), saya yang membersihkan (Issue #5).
 
 ### Entri 2: Skrip pembersihan data (issue #5)
 
