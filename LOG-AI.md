@@ -1,6 +1,6 @@
 ## Kaila Adnani
 
-Alat AI: Claude (Anthropic), lewat claude.ai. Entri 1–4 bertanggal 27 November 2026 (model Claude Sonnet 5.5); entri 5 bertanggal 9 Desember 2026 (model Claude Opus 5.5).
+Alat AI: Claude (Anthropic), lewat claude.ai. Entri 1–4 bertanggal 27 November 2026 (model Claude Sonnet 5.5); entri 5–6 bertanggal 9 Desember 2026 (model Claude Opus 5.5).
 
 ### Entri 1: Memahami tugas dan menyusun langkah kerja
 
@@ -43,6 +43,16 @@ Alat AI: Claude (Anthropic), lewat claude.ai. Entri 1–4 bertanggal 27 November
 - **Yang dicek:**
   - Oleh AI: skrip diuji pada data buatan berisi kasus yang sudah diketahui jawabannya. Kalender 2026 dicocokkan dengan data Google Calendar libur Indonesia; daftar cuti bersama dicocokkan dengan pustaka `holidays` yang mencantumkan SKB/Keppres. AI mengunduh ulang data PIHPS lewat browser dan menghitung ulang angka dasar (48.825 baris, 2.325 tanggal, 2.376 sel kosong, 113 tanggal kosong, 22 lonjakan), semuanya sama dengan `sumber-data.md`. Penjelasan 17 Maret 2022 dicek ke berita dan Permendag No. 11 Tahun 2022. Setiap file yang diunggah ke GitHub dibandingkan ulang dengan file aslinya dan identik.
   - Oleh saya: menjalankan `bersihkan_pihps.py` dan `cek_kualitas_data.py` di Google Colab dengan 9 file data mentah saya; hasilnya 48.825 baris, 113 tanggal kosong (106 cocok dengan kalender libur), 1 tanggal kosong sebagian, dan 22 lonjakan, sama dengan angka di `sumber-data.md` dan hitungan AI.
+
+### Entri 6: Koreksi Entri 1 dan kamus hasil analisis lanjutan (tugas dari Shaula)
+
+- **Tanggal:** 2026-12-09
+- **Nama:** Kaila
+- **Perintah:** Meneruskan daftar tugas dari Shaula, lalu meminta AI memperbaiki satu kalimat di Entri 1 dan menyusun kamus untuk 9 file hasil analisis lanjutan di `kamus-data.md`.
+- **Hasil:** Kalimat Entri 1 diperbaiki (data diambil Shaula, saya yang membersihkan). Bagian baru "Hasil analisis lanjutan" di `kamus-data.md` berisi istilah umum dan arti kolom 9 file.
+- **Yang dicek:**
+  - Oleh AI: arti tiap kolom diambil dari kode `scripts/analisis_lanjutan.py` dan `analisis_harga_pangan.py`, lalu dicocokkan dengan isi file (jumlah baris, horizon, satuan, ambang anomali).
+  - Oleh saya: membaca draf kamus sebelum dimasukkan ke PR #9 dan menyetujuinya.
 
 ---
 
