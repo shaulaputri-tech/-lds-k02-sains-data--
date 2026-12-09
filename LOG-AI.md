@@ -1,6 +1,6 @@
 ## Kaila Adnani
 
-Alat AI: Claude Sonnet 5.5 (Anthropic), lewat claude.ai. Semua entri bertanggal 27 November 2026.
+Alat AI: Claude (Anthropic), lewat claude.ai. Entri 1–4 bertanggal 27 November 2026 (model Claude Sonnet 5.5); entri 5 bertanggal 9 Desember 2026 (model Claude Opus 5.5).
 
 ### Entri 1: Memahami tugas dan menyusun langkah kerja
 
@@ -33,6 +33,16 @@ Alat AI: Claude Sonnet 5.5 (Anthropic), lewat claude.ai. Semua entri bertanggal 
 - **Perintah:** Meminta draf `sumber-data.md` untuk topik harga pangan.
 - **Hasil:** Berkas berisi sumber, cara mengambil, lisensi dan izin, frekuensi, perkiraan baris, data pribadi, dan keterbatasan.
 - **Yang dicek:** Angka dalam berkas (48.825 baris, 113 hari kosong, 2.376 sel kosong, 22 lonjakan) saya cocokkan dengan hasil skrip. Tautan sumber dan keterangan cara pengambilan saya cocokkan dengan `metadata_pengambilan.json` dan dengan halaman situs PIHPS yang saya buka sendiri.
+
+### Entri 5: Kalender libur dan pemeriksaan kualitas data (lanjutan issue #5)
+
+- **Tanggal:** 2026-12-09
+- **Nama:** Kaila
+- **Perintah:** Meminta AI membaca seluruh repo kelompok, lalu menutup tiga catatan yang masih terbuka di `sumber-data.md`: kecocokan 113 tanggal kosong dengan kalender libur resmi, tanggal kosong sebagian 17 Maret 2022, dan 22 lonjakan harga lebih dari 50%. AI juga diminta mengunggah hasilnya ke GitHub lewat browser dengan akun saya sendiri (saya yang login), dalam PR #9.
+- **Hasil:** (1) `data/referensi/kalender_libur_2018_2026.csv` (210 tanggal libur nasional, cuti bersama, dan libur khusus) beserta `README.md`. (2) `scripts/cek_kualitas_data.py`. (3) `hasil_analisis/kualitas_*.csv` dan `kualitas_ringkasan.md`. (4) Pembaruan bagian keterbatasan di `sumber-data.md` dan `kamus-data.md`. Skrip pembersihan asli saya (`scripts/bersihkan_pihps.py`) ikut diunggah tanpa perubahan. Temuan baru: 106 dari 113 tanggal kosong cocok dengan hari libur; sejak 2024 harga pada hari libur sama persis dengan hari kerja sebelumnya (kemungkinan salinan); 17 Maret 2022 bertepatan dengan pencabutan HET minyak goreng kemasan; 11 dari 22 lonjakan terjadi menjelang Idul Fitri.
+- **Yang dicek:**
+  - Oleh AI: skrip diuji pada data buatan berisi kasus yang sudah diketahui jawabannya. Kalender 2026 dicocokkan dengan data Google Calendar libur Indonesia; daftar cuti bersama dicocokkan dengan pustaka `holidays` yang mencantumkan SKB/Keppres. AI mengunduh ulang data PIHPS lewat browser dan menghitung ulang angka dasar (48.825 baris, 2.325 tanggal, 2.376 sel kosong, 113 tanggal kosong, 22 lonjakan), semuanya sama dengan `sumber-data.md`. Penjelasan 17 Maret 2022 dicek ke berita dan Permendag No. 11 Tahun 2022. Setiap file yang diunggah ke GitHub dibandingkan ulang dengan file aslinya dan identik.
+  - Oleh saya: menjalankan `bersihkan_pihps.py` dan `cek_kualitas_data.py` di Google Colab dengan 9 file data mentah saya; hasilnya 48.825 baris, 113 tanggal kosong (106 cocok dengan kalender libur), 1 tanggal kosong sebagian, dan 22 lonjakan, sama dengan angka di `sumber-data.md` dan hitungan AI.
 
 ---
 
