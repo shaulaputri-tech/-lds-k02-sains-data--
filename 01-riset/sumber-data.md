@@ -46,11 +46,12 @@ Tidak ada. Data berupa harga komoditas (rata-rata) per tanggal, tanpa identitas 
 
 ## 7. Keterbatasan
 
-1. **Hari libur tidak ada data.** Pada hari libur, nilai harga berupa tanda "-" dan diperlakukan sebagai kosong. Ada 113 tanggal tanpa data sama sekali dan 1 tanggal kosong sebagian (17 Maret 2022). Kecocokan tanggal kosong dengan kalender libur resmi belum diperiksa.
+1. **Hari libur tidak ada data.** Pada hari libur, nilai harga berupa tanda "-" dan diperlakukan sebagai kosong. Ada 113 tanggal tanpa data sama sekali; 106 di antaranya (94%) cocok dengan kalender libur nasional, cuti bersama, atau libur khusus (`data/referensi/kalender_libur_2018_2026.csv`). Tujuh tanggal kosong bukan hari libur dan penyebabnya tidak diketahui. Sebaliknya, 65 hari libur pada hari kerja tetap ada harganya; sejak 2024 harga pada hari-hari itu sama persis dengan hari kerja sebelumnya, sehingga kemungkinan besar merupakan salinan, bukan hasil survei. Rincian di `hasil_analisis/kualitas_ringkasan.md` (dibuat dengan `scripts/cek_kualitas_data.py`).
+   - **17 Maret 2022 kosong sebagian.** Yang kosong hanya 3 komoditas minyak goreng, sehari setelah HET minyak goreng kemasan dicabut (Permendag No. 11 Tahun 2022, 16 Maret 2022). Pada 18 Maret harga minyak goreng kemasan naik 78,6%.
 2. **Tanda "-" berarti kosong.** Total 2.376 sel (4,9%). Nilai kosong tidak diisi dengan perkiraan.
 3. **Satuan harga per kg atau liter**, dalam Rupiah, sesuai komoditas.
 4. **Harga adalah rata-rata** dari pasar tradisional yang disurvei PIHPS di Kota Semarang, sehingga tidak mewakili harga di setiap pasar atau pedagang.
-5. **Ada lonjakan harga tidak wajar** (lebih dari 50% antar-pengamatan) sebanyak 22 kejadian, sebagian besar pada cabai. Angkanya dibiarkan sesuai sumber dan dicatat di temuan kualitas.
+5. **Ada lonjakan harga besar** (lebih dari 50% antar-pengamatan) sebanyak 22 kejadian: 20 pada cabai dan 2 pada minyak goreng kemasan (pencabutan HET, Maret 2022). Sebelas terjadi dalam 21 hari menjelang Idul Fitri. Tidak ada yang terdeteksi sebagai salah input, sehingga semua angka dibiarkan sesuai sumber. Rincian di `hasil_analisis/kualitas_lonjakan.csv`.
 6. **Data 2026 belum penuh**, hanya sampai 27 November 2026.
 
 ## 8. Catatan template
