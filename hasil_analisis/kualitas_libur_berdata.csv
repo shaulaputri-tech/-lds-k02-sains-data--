@@ -1,0 +1,66 @@
+tanggal,hari,keterangan,jenis,komoditas_sama_dgn_sebelumnya,salinan_hari_sebelumnya
+2018-06-11,Senin,Cuti bersama,cuti bersama,14/21,tidak
+2018-06-12,Selasa,Cuti bersama,cuti bersama,13/21,tidak
+2018-06-13,Rabu,Cuti bersama,cuti bersama,15/21,tidak
+2018-06-18,Senin,Cuti bersama,cuti bersama,12/21,tidak
+2018-06-19,Selasa,Cuti bersama,cuti bersama,16/21,tidak
+2018-06-20,Rabu,Cuti bersama,cuti bersama,17/21,tidak
+2019-06-03,Senin,Cuti bersama,cuti bersama,13/21,tidak
+2019-06-04,Selasa,Cuti bersama,cuti bersama,19/21,tidak
+2019-12-24,Selasa,Cuti bersama,cuti bersama,18/21,tidak
+2020-04-10,Jumat,Wafat Yesus Kristus,libur nasional,21/21,ya
+2020-05-21,Kamis,Kenaikan Yesus Kristus,libur nasional,17/21,tidak
+2020-08-21,Jumat,Cuti bersama,cuti bersama,18/21,tidak
+2023-01-23,Senin,Cuti bersama,cuti bersama,21/21,ya
+2023-03-22,Rabu,Hari Suci Nyepi,libur nasional,21/21,ya
+2023-03-23,Kamis,Cuti bersama,cuti bersama,21/21,ya
+2023-04-19,Rabu,Cuti bersama,cuti bersama,16/21,tidak
+2023-04-20,Kamis,Cuti bersama,cuti bersama,14/21,tidak
+2023-05-18,Kamis,Kenaikan Yesus Kristus,libur nasional,17/21,tidak
+2024-02-09,Jumat,Cuti bersama,cuti bersama,21/21,ya
+2024-04-08,Senin,Cuti bersama,cuti bersama,21/21,ya
+2024-04-09,Selasa,Cuti bersama,cuti bersama,21/21,ya
+2024-04-12,Jumat,Cuti bersama,cuti bersama,21/21,ya
+2024-04-15,Senin,Cuti bersama,cuti bersama,21/21,ya
+2024-05-09,Kamis,Kenaikan Yesus Kristus,libur nasional,21/21,ya
+2024-05-10,Jumat,Cuti bersama,cuti bersama,21/21,ya
+2024-05-23,Kamis,Hari Raya Waisak,libur nasional,21/21,ya
+2024-05-24,Jumat,Cuti bersama,cuti bersama,21/21,ya
+2024-06-17,Senin,Idul Adha,libur nasional,21/21,ya
+2024-06-18,Selasa,Cuti bersama,cuti bersama,21/21,ya
+2024-12-25,Rabu,Hari Raya Natal,libur nasional,21/21,ya
+2024-12-26,Kamis,Cuti bersama,cuti bersama,21/21,ya
+2025-04-01,Selasa,Idul Fitri (hari 2),libur nasional,21/21,ya
+2025-04-02,Rabu,Cuti bersama,cuti bersama,21/21,ya
+2025-04-03,Kamis,Cuti bersama,cuti bersama,21/21,ya
+2025-04-04,Jumat,Cuti bersama,cuti bersama,21/21,ya
+2025-04-07,Senin,Cuti bersama,cuti bersama,21/21,ya
+2025-04-18,Jumat,Wafat Yesus Kristus,libur nasional,21/21,ya
+2025-05-01,Kamis,Hari Buruh Internasional,libur nasional,21/21,ya
+2025-05-12,Senin,Hari Raya Waisak,libur nasional,21/21,ya
+2025-05-13,Selasa,Cuti bersama,cuti bersama,21/21,ya
+2025-05-29,Kamis,Kenaikan Yesus Kristus,libur nasional,21/21,ya
+2025-05-30,Jumat,Cuti bersama,cuti bersama,21/21,ya
+2025-06-06,Jumat,Idul Adha,libur nasional,21/21,ya
+2025-06-09,Senin,Cuti bersama,cuti bersama,21/21,ya
+2025-06-27,Jumat,Tahun Baru Islam,libur nasional,21/21,ya
+2025-08-18,Senin,Libur tambahan HUT RI ke-80,libur khusus,21/21,ya
+2025-09-05,Jumat,Maulid Nabi Muhammad,libur nasional,21/21,ya
+2025-12-26,Jumat,Cuti bersama,cuti bersama,21/21,ya
+2026-02-16,Senin,Cuti bersama,cuti bersama,21/21,ya
+2026-02-17,Selasa,Tahun Baru Imlek,libur nasional,21/21,ya
+2026-03-18,Rabu,Cuti bersama,cuti bersama,21/21,ya
+2026-03-19,Kamis,Hari Suci Nyepi,libur nasional,21/21,ya
+2026-03-20,Jumat,Cuti bersama,cuti bersama,21/21,ya
+2026-03-23,Senin,Cuti bersama,cuti bersama,21/21,ya
+2026-03-24,Selasa,Cuti bersama,cuti bersama,21/21,ya
+2026-04-03,Jumat,Wafat Yesus Kristus,libur nasional,21/21,ya
+2026-05-01,Jumat,Hari Buruh Internasional,libur nasional,21/21,ya
+2026-05-14,Kamis,Kenaikan Yesus Kristus,libur nasional,21/21,ya
+2026-05-15,Jumat,Cuti bersama,cuti bersama,21/21,ya
+2026-05-27,Rabu,Idul Adha,libur nasional,21/21,ya
+2026-05-28,Kamis,Cuti bersama,cuti bersama,21/21,ya
+2026-06-01,Senin,Hari Lahir Pancasila,libur nasional,21/21,ya
+2026-06-16,Selasa,Tahun Baru Islam,libur nasional,21/21,ya
+2026-08-17,Senin,Hari Kemerdekaan RI,libur nasional,21/21,ya
+2026-08-25,Selasa,Maulid Nabi Muhammad,libur nasional,21/21,ya

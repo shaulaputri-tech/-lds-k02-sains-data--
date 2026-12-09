@@ -1,0 +1,23 @@
+komoditas,kategori,tanggal_sebelum,harga_sebelum,tanggal,harga,perubahan_persen,arah,kembali_ke_level_semula,pengamatan_sampai_kembali,menjelang_idul_fitri,peristiwa_terkait,dugaan
+Cabai Merah Besar,Cabai Merah,2018-06-08,30000,2018-06-11,48750,62.5,naik,ya,5,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Merah Keriting,Cabai Merah,2018-06-08,22250,2018-06-11,36000,61.8,naik,tidak,,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Rawit Merah,Cabai Rawit,2019-04-18,16750,2019-04-22,29250,74.6,naik,tidak,,tidak,,kemungkinan perubahan harga nyata
+Cabai Merah Besar,Cabai Merah,2019-05-31,50000,2019-06-03,85000,70.0,naik,tidak,,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Rawit Merah,Cabai Rawit,2019-05-31,21250,2019-06-03,35000,64.7,naik,ya,2,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Merah Besar,Cabai Merah,2019-06-04,85000,2019-06-10,36250,-57.4,turun,tidak,,tidak,,kemungkinan perubahan harga nyata
+Cabai Rawit Hijau,Cabai Rawit,2019-06-04,25000,2019-06-10,40000,60.0,naik,ya,3,tidak,,kemungkinan perubahan harga nyata
+Cabai Merah Besar,Cabai Merah,2020-05-19,17000,2020-05-20,27500,61.8,naik,ya,3,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Rawit Hijau,Cabai Rawit,2020-05-19,18000,2020-05-20,27500,52.8,naik,tidak,,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Rawit Merah,Cabai Rawit,2020-05-19,20000,2020-05-20,33750,68.8,naik,ya,3,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Merah Keriting,Cabai Merah,2021-05-03,24000,2021-05-04,37500,56.2,naik,tidak,,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Rawit Merah,Cabai Rawit,2021-11-26,27750,2021-11-29,42250,52.3,naik,tidak,,tidak,,kemungkinan perubahan harga nyata
+Minyak Goreng Kemasan Bermerk 1,Minyak Goreng,2022-03-16,14000,2022-03-18,25000,78.6,naik,tidak,,tidak,"HET minyak goreng kemasan dicabut (Permendag No. 11 Tahun 2022, ditetapkan 16 Maret 2022)",perubahan harga nyata (ada peristiwa kebijakan)
+Minyak Goreng Kemasan Bermerk 2,Minyak Goreng,2022-03-16,14000,2022-03-18,25000,78.6,naik,tidak,,tidak,"HET minyak goreng kemasan dicabut (Permendag No. 11 Tahun 2022, ditetapkan 16 Maret 2022)",perubahan harga nyata (ada peristiwa kebijakan)
+Cabai Merah Besar,Cabai Merah,2022-04-22,31750,2022-04-25,54500,71.7,naik,tidak,,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Rawit Hijau,Cabai Rawit,2022-05-27,42500,2022-05-30,68750,61.8,naik,tidak,,tidak,,kemungkinan perubahan harga nyata
+Cabai Merah Besar,Cabai Merah,2022-12-30,31750,2023-01-02,50000,57.5,naik,tidak,,tidak,,kemungkinan perubahan harga nyata
+Cabai Rawit Merah,Cabai Rawit,2023-03-02,40000,2023-03-03,63750,59.4,naik,tidak,,tidak,,kemungkinan perubahan harga nyata
+Cabai Merah Besar,Cabai Merah,2023-04-14,28750,2023-04-17,43750,52.2,naik,ya,5,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Merah Keriting,Cabai Merah,2023-04-14,28750,2023-04-17,43750,52.2,naik,ya,5,ya,,perubahan harga nyata (musim Idul Fitri)
+Cabai Rawit Hijau,Cabai Rawit,2024-03-14,46250,2024-03-15,76250,64.9,naik,tidak,,tidak,,kemungkinan perubahan harga nyata
+Cabai Rawit Hijau,Cabai Rawit,2025-02-28,50500,2025-03-03,80000,58.4,naik,ya,5,tidak,,kemungkinan perubahan harga nyata
