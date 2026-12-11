@@ -21,3 +21,19 @@ Pertanyaan v1: mengapa perlu sistem database dan analisis kelompok (**Belanja He
 ## Kapan alternatif lebih baik
 - Jika pengguna hanya ingin mengecek harga rata-rata nasional atau membandingkan harga antar provinsi di seluruh Indonesia secara *real-time*, **Panel Harga Bapanas** atau **SP2KP Kemendag** sudah mencukupi.
 - Jika peneliti atau warga membutuhkan dataset statistik resmi Kota Semarang lintas sektor dalam format tabel mentah, **Portal Satu Data Kota Semarang** tetap menjadi rujukan utama.
+
+## Perbandingan fitur dengan dashboard v2
+
+Dicek 11 Des 2026 di situs masing-masing. Dashboard kita: [belanja-hemat-semarang.streamlit.app](https://belanja-hemat-semarang.streamlit.app).
+
+| Fitur | Satu Data Semarang | Panel Harga Bapanas | SP2KP Kemendag | Dashboard kita |
+|---|---|---|---|---|
+| Harga terbaru | ✗ (hanya indikator tahunan, mis. IHK dan koefisien variasi harga) | ✓ harian, tingkat produsen, nasional sampai kab/kota | ✓ harian, nasional sampai kab/kota | ✓ data PIHPS s.d. 27 Nov 2026 (diperbarui manual, bukan *real-time*) |
+| Tren historis | Sebagian (tahunan) | Sebagian (pilih periode tanggal pada peta) | ✓ grafik sebulan terakhir + Tabulasi Harga per rentang tanggal | ✓ 2018–2026 |
+| Pola musiman / Idul Fitri | ✗ | ✗ | ✗ | ✓ |
+| Prediksi harga | ✗ | ✗ | ✗ | ✓ 4, 8, dan 12 minggu ke depan |
+| Saran kapan beli | ✗ | ✗ | ✗ | ✓ (memperhitungkan daya simpan) |
+| Kalkulator / perencana anggaran | ✗ | ✗ | ✗ | ✓ |
+| Peta | ✗ (ada Geoportal, tetapi bukan peta harga) | ✓ status harga per provinsi | ✓ perbandingan harga per provinsi | ✓ 16 kecamatan Kota Semarang |
+
+Kesimpulan: ketiga alternatif unggul untuk harga terbaru dan cakupan wilayah, sedangkan dashboard kita mengisi celah analisis pola, prediksi, dan saran belanja untuk satu kota.

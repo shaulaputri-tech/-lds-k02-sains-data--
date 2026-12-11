@@ -94,6 +94,15 @@ Alat AI: Google Gemini (`gemini.google.com` versi web), diakses lewat Google Chr
 - **Hasil:** Penambahan subbagian `Harness Galih Chandra Athallah` dan `Sambungan ke aplikasi lain (riset dasbor pembanding)` di `HARNESS.md`, penambahan hasil uji perbandingan skill serta kandidat skill yang ditolak di `SKILL-TERPASANG.md`, dan pencatatan riwayat kerja AI di `LOG-AI.md`.
 - **Yang dicek:** Saya memastikan catatan milik Shaula dan Kaila tetap utuh, nomor commit dan nama berkas bukti cocok dengan riwayat repositori GitHub, dan seluruh entri di-commit langsung menggunakan akun GitHub saya (`galihabdann04-code`).
 
+### Entri 4: Perbaikan tautan Papan Status, persetujuan pertanyaan v2, dan perbandingan fitur di `KENAPA-KAMI.md` (Issue #2, #3)
+
+- **Tanggal:** 2026-12-11
+- **Nama:** Galih
+- **Alat AI:** Claude (claude.ai) dengan browser bawaan aplikasi desktop Claude, memakai akun GitHub saya.
+- **Perintah:** Meminta AI mengerjakan sisa tugas saya di GitHub sesuai daftar dari Shaula: memperbaiki tautan Papan Status, menutup Issue #2, dan menambah tabel perbandingan fitur di `KENAPA-KAMI.md`.
+- **Hasil:** (a) 8 tautan Papan Status di `README.md` diarahkan ke repo `shaulaputri-tech`. (b) Issue #2 ditutup dengan komentar "Setuju dengan pertanyaan v2" setelah AI meringkas isi v2 dan saya menyetujuinya. (c) Bagian "Perbandingan fitur dengan dashboard v2" di `KENAPA-KAMI.md`.
+- **Yang dicek:** Oleh AI: README dibaca ulang setelah diubah (0 tautan lama tersisa, 8 tautan baru); ketiga situs pembanding dibuka langsung pada 11 Des 2026 (Panel Harga Bapanas: halaman beranda dan peta; SP2KP: beranda dan Tabulasi Harga; Satu Data Semarang: pencarian "harga" hanya berisi indikator tahunan); dashboard dibangunkan dari mode tidur dan halaman Ringkasan tampil dengan data s.d. 27 Nov 2026. Oleh Galih: saya membuka SP2KP Kemendag dan melihat peta perbandingan harga di tingkat provinsi, grafik Series Perkembangan Harga Nasional Tertimbang (HNT) sebulan terakhir, serta tabel perbandingan harga nasional tertimbang untuk beras, gula, minyak goreng, daging, dan komoditas lain. Ini sesuai dengan baris "Tren historis" dan "Peta" untuk SP2KP di tabel `KENAPA-KAMI.md`.
+
 ---
 
 ## Shaula Putri
