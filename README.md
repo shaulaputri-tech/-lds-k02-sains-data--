@@ -26,7 +26,13 @@ Catatan kerja AI terdokumentasi di [LOG-AI.md](LOG-AI.md).
 
 ## Anggota
 
-Lihat [00-admin/anggota.md](00-admin/anggota.md).
+| Nama | NIM | GitHub |
+|---|---|---|
+| Kaila Adnani | 12010223140037 | [@Kailaadnani](https://github.com/Kailaadnani) |
+| Galih Chandra Athallah | 12010223140048 | [@galihabdann04-code](https://github.com/galihabdann04-code) |
+| Shaula Putri Purnama | 12010223140068 | [@shaulaputri-tech](https://github.com/shaulaputri-tech) |
+
+Peran dan pembagian kerja lengkap: lihat [00-admin/anggota.md](00-admin/anggota.md).
 
 ## Struktur
 
