@@ -1,4 +1,4 @@
-# -lds-k02-sains-data--
+# Belanja Hemat Bergizi Semarang
 
 Repo Kelompok 2 — Lab Sains Data, Program Studi Bisnis Digital FEB UNDIP.
 
@@ -13,13 +13,13 @@ Repo Kelompok 2 — Lab Sains Data, Program Studi Bisnis Digital FEB UNDIP.
 | TK1 | [KENAPA-KAMI.md](https://github.com/shaulaputri-tech/-lds-k02-sains-data--/tree/tugas-1/KENAPA-KAMI.md) v1 | Galih | Selesai (v1 harga pangan + tangkapan layar) |
 | TK1 | [HARNESS.md](https://github.com/shaulaputri-tech/-lds-k02-sains-data--/tree/tugas-1/HARNESS.md), [SKILL-TERPASANG.md](https://github.com/shaulaputri-tech/-lds-k02-sains-data--/tree/tugas-1/SKILL-TERPASANG.md) | Semua | Selesai (bagian Shaula, Kaila & Galih terisi; uji skill Kaila ditambahkan di PR #9) |
 
-> Tautan di atas mengarah ke tag `tugas-1` dan baru bisa dibuka setelah Release `tugas-1` terbit. Uji satu per satu setelah Release dibuat.
+> Tautan di atas mengarah ke tag `tugas-1` dari Release `tugas-1` (terbit 11 Desember 2026).
 
 ## Progres
 
 | Pekerjaan | Penanggung jawab | Status | Tautan |
 |---|---|---|---|
-| Sistem Analisis & Rekomendasi Belanja Hemat Bergizi Semarang (Harga Pangan PIHPS 2018–2026) | Kelompok 2 | Tahap TK1 (riset & dokumentasi) | [`01-riset/`](01-riset/) |
+| Sistem Analisis & Rekomendasi Belanja Hemat Bergizi Semarang (Harga Pangan PIHPS 2018–2026) | Kelompok 2 | TK1 selesai: riset, pengambilan & pembersihan data, analisis 4 jenis, dan dashboard; Release `tugas-1` terbit | [`01-riset/`](01-riset/) |
 | Dashboard "Belanja Hemat Bergizi Semarang" (Issue #7) | Shaula | Selesai & live — versi 2: 6 halaman (Ringkasan + peta 16 kecamatan, Apa yang terjadi?, Mengapa?, Ke depan, Rencana Belanja, Data & Metodologi); prediksi 4/8/12 minggu, saran beli dengan daya simpan, perencana anggaran; hanya data ringkasan & hasil agregat | [belanja-hemat-semarang.streamlit.app](https://belanja-hemat-semarang.streamlit.app) · [`dashboard/`](dashboard/) |
 
 Catatan kerja AI terdokumentasi di [LOG-AI.md](LOG-AI.md).
