@@ -34,6 +34,21 @@ Catatan kerja AI terdokumentasi di [LOG-AI.md](LOG-AI.md).
 
 Peran dan pembagian kerja lengkap: lihat [00-admin/anggota.md](00-admin/anggota.md).
 
+## Cara menjalankan
+
+Dashboard online (tanpa instalasi): **https://belanja-hemat-semarang.streamlit.app**
+
+Menjalankan di laptop sendiri (Python 3.9–3.14):
+
+```bash
+git clone https://github.com/shaulaputri-tech/-lds-k02-sains-data--.git
+cd -- -lds-k02-sains-data--
+pip install -r dashboard/requirements.txt
+streamlit run dashboard/app.py
+```
+
+Di Windows (PowerShell), baris kedua diganti `cd .\-lds-k02-sains-data--`. Dashboard terbuka di browser (biasanya http://localhost:8501). Data ringkasan dan hasil analisis sudah ada di repo, jadi tidak perlu mengunduh data mentah.
+
 ## Struktur
 
 ```
