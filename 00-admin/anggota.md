@@ -3,10 +3,10 @@
 | Nama | NIM | Akun GitHub | Peran |
 |---|---|---|---|
 | Galih Chandra Athallah| 12010223140048 | https://github.com/galihabdann04-code | Ketua |
-| Shaula Putri Purnama | 12010223140068 | https://github.com/shaulaputri-tech | anggota|
-| Kaila Adnani | 12010223140037 | https://github.com/Kailaadnani | anggota |
+| Shaula Putri Purnama | 12010223140068 | https://github.com/shaulaputri-tech | Anggota |
+| Kaila Adnani | 12010223140037 | https://github.com/Kailaadnani | Anggota |
 
-Catatan: jangan tulis nomor HP, email pribadi, atau alamat di berkas ini.
+Berkas ini tidak memuat nomor HP, email pribadi, atau alamat.
 
 ## Pembagian kerja dan bukti
 

@@ -1,6 +1,6 @@
 # Sampel Data
 
-Taruh potongan kecil sumber utama di sini (mis. 100 baris CSV), setelah kolom data pribadi dibuang.
+Folder ini berisi potongan kecil data bersih (sampel), tanpa kolom data pribadi.
 Data asli disimpan di `data/mentah/`, yang tidak di-commit (tercantum di `.gitignore`).
 
 ## Isi saat ini (topik harga pangan)

@@ -181,3 +181,11 @@ karena sempat tertimpa saat `LOG-AI.md` diperbarui; isinya tidak diubah selain p
 - **Perintah:** Meminta AI memeriksa commit baru Galih dan Kaila (9–12 Des 2026), lalu merapikan sisa dokumen milik Shaula: judul README, catatan Release, status Progres, dan catatan uji skill `chrome-browser` di `SKILL-TERPASANG.md`.
 - **Hasil:** Judul README menjadi "Belanja Hemat Bergizi Semarang"; catatan Papan Status diperbarui karena Release `tugas-1` sudah terbit; status Progres TK1 diperbarui; baris `chrome-browser` ditulis apa adanya (tidak diuji dengan vs tanpa). Dua branch Kaila yang sudah digabung ke `main` dihapus.
 - **Yang dicek:** Oleh AI: bagian LOG-AI Shaula tidak diubah anggota lain; Galih dan Kaila hanya mengubah bagian masing-masing; tidak ada data mentah di commit baru; tautan Papan Status ke tag `tugas-1` dapat dibuka. Oleh Shaula: memastikan nama lengkap "Shaula Putri Purnama" di README dan `anggota.md` benar.
+
+### Entri 10: Cara menjalankan, Release v1.0.0, dan keterangan berkas
+
+- **Tanggal:** 2026-12-19
+- **Nama:** Shaula
+- **Perintah:** Mencocokkan repo dengan daftar pengumpulan dari kelas (invite collaborator, projek bisa dijalankan, Release), lalu memperbarui keterangan di `00-admin/`, `data/sampel/README.md`, `01-riset/sumber-data.md`, dan komentar `scripts/analisis_harga_pangan.py`.
+- **Hasil:** README memuat bagian "Cara menjalankan"; tag `tugas-1` dipindah ke commit terbaru tanpa mengubah Release buatan Galih; Release `v1.0.0` diterbitkan; undangan `stdsquare` dikirim ulang (`fadhilhusein` sudah menjadi collaborator); `00-admin/bukti/README.md` berisi daftar 10 berkas bukti beserta keterangannya; keterangan di berkas lain diperbarui.
+- **Yang dicek:** Oleh AI: repo di-clone ulang ke folder baru, dependensi dipasang dari `dashboard/requirements.txt`, dan keenam halaman dashboard berjalan tanpa error; delapan tautan Papan Status ke tag `tugas-1` dapat dibuka; keterangan berkas bukti dicocokkan dengan isi gambar. Catatan pemakaian AI di LOG-AI, HARNESS, SKILL-TERPASANG, dan file lain tidak diubah. Oleh Shaula: memverifikasi akses pengaturan repo lewat kode email.

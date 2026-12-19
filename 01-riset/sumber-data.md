@@ -54,7 +54,7 @@ Tidak ada. Data berupa harga komoditas (rata-rata) per tanggal, tanpa identitas 
 5. **Ada lonjakan harga besar** (lebih dari 50% antar-pengamatan) sebanyak 22 kejadian: 20 pada cabai dan 2 pada minyak goreng kemasan (pencabutan HET, Maret 2022). Sebelas terjadi dalam 21 hari menjelang Idul Fitri. Tidak ada yang terdeteksi sebagai salah input, sehingga semua angka dibiarkan sesuai sumber. Rincian di `hasil_analisis/kualitas_lonjakan.csv`.
 6. **Data 2026 belum penuh**, hanya sampai 27 November 2026.
 
-## 8. Catatan template
+## 8. Catatan kelengkapan sumber
 
 - **Sumber utama:** nomor 1. **Memenuhi** syarat ~500 baris dan minimal 24 periode: 48.825 baris; 2.325 periode
   harian atau 107 periode bulanan (Januari 2018 – November 2026).

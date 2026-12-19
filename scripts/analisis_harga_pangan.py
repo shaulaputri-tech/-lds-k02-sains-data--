@@ -1,7 +1,7 @@
 """
 Issue 6 — Analisis 4 jenis harga pangan harian Kota Semarang (PIHPS, 2018–2026).
 
-Disiapkan Shaula (dengan bantuan AI) dari draf untuk Issue 6; Kaila dapat meninjau dan mengubahnya.
+Disiapkan Shaula (dengan bantuan AI) untuk Issue 6.
 
 Masukan : data/mentah/pihps_kota_semarang_<tahun>.json  (hasil scripts/ambil_data_pihps.py)
 Keluaran: hasil_analisis/
